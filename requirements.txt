@@ -1,0 +1,7 @@
+# Runtime dependencies (versions verified together on Python 3.13.4, Windows)
+pandas==3.1.2
+numpy==2.5.5
+streamlit==1.68.0
+plotly==7.2.0
+openpyxl==3.1.5
+xlrd==2.0.2
