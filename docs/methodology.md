@@ -31,8 +31,8 @@ All KPIs are computed consistently across both Python (`src/analytics.py`) and S
 ## 3. SQL Methodology
 - Cleaned records are loaded into the `sales` table in `database/sales.db`.
 - `sql/schema.sql` defines the table structure and supporting indexes on date, region, category, and customer/order keys.
-- `sql/business_queries.sql` contains 17+ analytical queries covering executive KPIs, monthly/yearly trends, category & sub-category profitability, top/bottom products, discount impact, regional & state performance, segment breakdown, customer RFM/lifetime value, and shipping mode efficiency.
-- Automated tests verify that SQL KPI outputs match Python Pandas outputs within floating-point tolerance.
+- `sql/business_queries.sql` contains 19 named analytical queries covering executive KPIs, monthly/yearly revenue and profit trends, YoY growth, category & sub-category profitability, top/bottom products, discount band impact on margin, regional performance, customer segment breakdown, top customers, customer concentration, and cumulative revenue.
+- Automated tests verify that SQL KPI outputs match Python Pandas outputs within floating-point tolerance (`1e-6`).
 
 ## 4. Analytical Assumptions
 - All monetary values (`Sales`, `Profit`) are denominated in USD.
@@ -41,6 +41,6 @@ All KPIs are computed consistently across both Python (`src/analytics.py`) and S
 
 ## 5. Dataset Limitations
 - **Sample / Educational Nature:** The Tableau Sample Superstore dataset is a synthetic/educational retail dataset created for BI demonstration, not audited corporate financial statements.
-- **Static Historical Window:** The dataset covers a fixed historical multi-year window and does not represent live streaming transactions.
+- **Static Historical Window & Future-Dated Sample Records:** The dataset spans `2023-01-03` to `2026-12-30` (a 4-year educational window periodically shifted forward by Tableau), including 277 synthetic rows dated `2026-12-10` to `2026-12-30`. Headline YoY growth (`+21.44%`) compares full-year 2026 against full-year 2025; equivalent YTD (`<= Dec 9`) comparison yields `+26.67%`.
 - **No Cost Breakdown:** Unit cost (`COGS`) is not explicitly provided as a separate column; it is implied by `Sales - Profit`.
 - **US-Centric Geography:** Regional analysis applies to US states and regions only.

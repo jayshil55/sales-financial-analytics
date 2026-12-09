@@ -1,11 +1,13 @@
 # Data Dictionary
 
 ## 1. Source Dataset
-- **Dataset:** Tableau Sample Superstore (educational/sample retail dataset)
-- **Grain:** One row per order line item (product within an order).
+- **Dataset:** Tableau Sample Superstore (`sample_superstore.xls`, sheet `Orders`)
+- **Observed Shape:** `10,194` raw rows × `21` columns → `10,194` cleaned rows × `29` columns (`data/processed/cleaned_sales.csv`)
+- **Observed Date Range:** `2023-01-03` to `2026-12-30` (educational sample data; includes 277 synthetic rows after `2026-12-09`)
+- **Grain:** One row per order line item (`5,111` distinct orders, `804` unique customers, `1,852` products).
 - **Currency:** USD ($)
 
-*Note: This dictionary documents the expected core schema and standard derived fields. Exact observed column names and types from the executed dataset are verified in `docs/validation_report.md` and `reports/data_quality_report.json`.*
+*Note: Raw columns like `Country/Region` and `State/Province` are normalized to `country` and `state` in `snake_case` during cleaning.*
 
 ## 2. Core Source Columns
 
@@ -32,12 +34,14 @@
 | `Discount` | Float | Fractional discount applied (e.g., `0.20` = 20%) | Numeric, `0.0 <= Discount <= 1.0` |
 | `Profit` | Float | Net line-item profit or loss in USD | Numeric (may be negative for loss-making lines) |
 
-## 3. Derived Fields (Generated During ETL)
+## 3. Derived Fields (8 Columns Generated During ETL)
 | Derived Field | Data Type | Formula / Logic | Purpose |
 | --- | --- | --- | --- |
-| `Order Year` / `order_year` | Integer | Year extracted from `Order Date` | Annual trend and YoY growth analysis |
-| `Order Month` / `order_month` | Integer / String | Month (or `YYYY-MM`) extracted from `Order Date` | Monthly seasonality and revenue trend |
-| `Order Quarter` / `order_quarter` | String | Calendar quarter (`YYYY-Q1`..`Q4`) | Quarterly executive reporting |
-| `Shipping Days` / `shipping_days` | Integer | `(Ship Date - Order Date).days` | Fulfillment speed and logistics analysis |
-| `Profit Margin` / `profit_margin` | Float | `Profit / Sales` (0 when `Sales == 0`) | Line-level profitability ratio |
-| `Discounted Flag` / `has_discount` | Boolean / Integer | `Discount > 0` | Discount impact analysis |
+| `order_year` | Int64 | Year extracted from `order_date` | Annual trend and YoY growth analysis |
+| `order_month` | Int64 | Month number (1–12) extracted from `order_date` | Monthly seasonality analysis |
+| `year_month` | string | `YYYY-MM` formatted from `order_date` | Chronological monthly time-series |
+| `order_quarter` | string | Calendar quarter (`YYYY-Q1`..`Q4`) | Quarterly executive reporting |
+| `shipping_days` | Int64 | `(ship_date - order_date).days` | Fulfillment speed and logistics analysis |
+| `profit_margin` | float64 | `(profit / sales) * 100` (`NaN` when `sales == 0`) | Line-level profitability in percentage points |
+| `loss_flag` | int64 | `1` if `profit < 0` else `0` | Loss-making line item identification |
+| `discount_band` | string | `0% (No Discount)`, `1-20%`, `21-40%`, `41-60%`, `61%+`, or `Unknown` | Discount impact analysis |
