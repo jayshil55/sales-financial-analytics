@@ -1,0 +1,273 @@
+{
+  "dataset_name": "Tableau Sample Superstore",
+  "generated_at_utc": "2026-12-09T18:01:33+00:00",
+  "original_row_count": 10194,
+  "cleaned_row_count": 10194,
+  "rejected_row_count": 0,
+  "duplicate_rows_removed": 0,
+  "column_count": 29,
+  "row_count_reconciliation": {
+    "original_row_count": 10194,
+    "cleaned_row_count": 10194,
+    "rejected_row_count": 0,
+    "duplicate_rows_removed": 0,
+    "duplicate_row_id_rows_removed": 0,
+    "accounted_row_count": 10194,
+    "difference": 0,
+    "reconciles": true
+  },
+  "missing_value_counts": {
+    "before_cleaning": {
+      "row_id": 0,
+      "order_id": 0,
+      "order_date": 0,
+      "ship_date": 0,
+      "ship_mode": 0,
+      "customer_id": 0,
+      "customer_name": 0,
+      "segment": 0,
+      "country": 0,
+      "city": 0,
+      "state": 0,
+      "postal_code": 0,
+      "region": 0,
+      "product_id": 0,
+      "category": 0,
+      "sub_category": 0,
+      "product_name": 0,
+      "sales": 0,
+      "quantity": 0,
+      "discount": 0,
+      "profit": 0
+    },
+    "after_cleaning": {
+      "row_id": 0,
+      "order_id": 0,
+      "order_date": 0,
+      "ship_date": 0,
+      "ship_mode": 0,
+      "customer_id": 0,
+      "customer_name": 0,
+      "segment": 0,
+      "country": 0,
+      "city": 0,
+      "state": 0,
+      "postal_code": 0,
+      "region": 0,
+      "product_id": 0,
+      "category": 0,
+      "sub_category": 0,
+      "product_name": 0,
+      "sales": 0,
+      "quantity": 0,
+      "discount": 0,
+      "profit": 0,
+      "order_year": 0,
+      "order_month": 0,
+      "year_month": 0,
+      "order_quarter": 0,
+      "shipping_days": 0,
+      "profit_margin": 0,
+      "loss_flag": 0,
+      "discount_band": 0
+    },
+    "non_critical_values_filled": {}
+  },
+  "duplicate_counts": {
+    "exact_duplicate_rows_removed": 0,
+    "row_id_duplicates_found": 0,
+    "row_id_duplicates_removed": 0,
+    "repeated_order_ids_preserved": true,
+    "distinct_orders": 5111,
+    "order_lines": 10194
+  },
+  "invalid_records": {
+    "invalid_discount_rows_flagged": 0,
+    "invalid_ship_date_rows_flagged": 0,
+    "negative_sales_rows_rejected": 0,
+    "non_positive_quantity_rows_rejected": 0,
+    "missing_or_invalid_date_rows_rejected": 0
+  },
+  "rejected_records": {
+    "count": 0,
+    "reason_counts": {},
+    "samples": []
+  },
+  "date_range": {
+    "min": "2023-01-03",
+    "max": "2026-12-30"
+  },
+  "validation_decisions": [
+    "1901 row(s) report negative profit. Losses are retained because they are a genuine business result, not a data error."
+  ],
+  "validation_checks": [
+    {
+      "check": "required_columns_present",
+      "status": "pass",
+      "detail": "All required columns present."
+    },
+    {
+      "check": "row_id_unique",
+      "status": "pass",
+      "detail": "0 duplicate row_id value(s)."
+    },
+    {
+      "check": "ship_date_not_before_order_date",
+      "status": "pass",
+      "detail": "0 shipment(s) before the order date; 0 missing ship date(s)."
+    },
+    {
+      "check": "sales_non_negative",
+      "status": "pass",
+      "detail": "0 negative sales value(s); 0 zero-revenue order line(s)."
+    },
+    {
+      "check": "quantity_positive",
+      "status": "pass",
+      "detail": "0 non-positive quantity row(s)."
+    },
+    {
+      "check": "discount_within_bounds",
+      "status": "pass",
+      "detail": "0 out-of-range discount(s); 0 missing/unknown discount(s)."
+    },
+    {
+      "check": "profit_present",
+      "status": "pass",
+      "detail": "0 missing profit value(s)."
+    },
+    {
+      "check": "negative_profit_preserved",
+      "status": "pass",
+      "detail": "1901 row(s) with negative profit retained. Losses are valid business results, not data errors, and are excluded from no analysis."
+    },
+    {
+      "check": "repeated_order_ids_preserved",
+      "status": "pass",
+      "detail": "10194 order lines across 5111 distinct orders; repeated order IDs are separate line items and are intentionally preserved."
+    },
+    {
+      "check": "cleaned_rows_available",
+      "status": "pass",
+      "detail": "10194 cleaned order line(s) available for analysis."
+    },
+    {
+      "check": "date_range_valid",
+      "status": "pass",
+      "detail": "Order dates span 2023-01-03 to 2026-12-30."
+    }
+  ],
+  "validation_summary": {
+    "passed": 11,
+    "warnings": 0,
+    "failed": 0
+  },
+  "source_information": {
+    "dataset_name": "Tableau Sample Superstore",
+    "source_type": "local_existing",
+    "source_url": null,
+    "source_path": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\data\\raw\\sample_superstore.xls",
+    "source_file_name": "sample_superstore.xls",
+    "source_file_size_bytes": 3422208,
+    "source_sha256": "5045ed4fec49cae2cc0dfc5ab0d204ba09efa767fe00c996822499e8cc42fbbd",
+    "acquired_at_utc": "2026-12-09T18:01:33+00:00",
+    "sheet_name": "Orders",
+    "workbook_sheets": "Orders,People,Returns",
+    "encoding": null,
+    "raw_row_count": 10194,
+    "raw_column_count": 21,
+    "raw_columns": [
+      "Row ID",
+      "Order ID",
+      "Order Date",
+      "Ship Date",
+      "Ship Mode",
+      "Customer ID",
+      "Customer Name",
+      "Segment",
+      "Country/Region",
+      "City",
+      "State/Province",
+      "Postal Code",
+      "Region",
+      "Product ID",
+      "Category",
+      "Sub-Category",
+      "Product Name",
+      "Sales",
+      "Quantity",
+      "Discount",
+      "Profit"
+    ],
+    "currency": "USD",
+    "usage_note": "Tableau Sample Superstore is an educational/sample retail dataset published by Tableau Public. It is used here for portfolio analytics and is not audited financial data.",
+    "raw_date_range": {
+      "min": "2023-01-03",
+      "max": "2026-12-30"
+    }
+  },
+  "schema": {
+    "columns": [
+      "row_id",
+      "order_id",
+      "order_date",
+      "ship_date",
+      "ship_mode",
+      "customer_id",
+      "customer_name",
+      "segment",
+      "country",
+      "city",
+      "state",
+      "postal_code",
+      "region",
+      "product_id",
+      "category",
+      "sub_category",
+      "product_name",
+      "sales",
+      "quantity",
+      "discount",
+      "profit",
+      "order_year",
+      "order_month",
+      "year_month",
+      "order_quarter",
+      "shipping_days",
+      "profit_margin",
+      "loss_flag",
+      "discount_band"
+    ],
+    "dtypes": {
+      "row_id": "Int64",
+      "order_id": "string",
+      "order_date": "datetime64[us]",
+      "ship_date": "datetime64[us]",
+      "ship_mode": "str",
+      "customer_id": "string",
+      "customer_name": "str",
+      "segment": "str",
+      "country": "str",
+      "city": "str",
+      "state": "str",
+      "postal_code": "string",
+      "region": "str",
+      "product_id": "string",
+      "category": "str",
+      "sub_category": "str",
+      "product_name": "str",
+      "sales": "float64",
+      "quantity": "float64",
+      "discount": "float64",
+      "profit": "float64",
+      "order_year": "Int64",
+      "order_month": "Int64",
+      "year_month": "string",
+      "order_quarter": "string",
+      "shipping_days": "Int64",
+      "profit_margin": "float64",
+      "loss_flag": "int64",
+      "discount_band": "string"
+    }
+  }
+}

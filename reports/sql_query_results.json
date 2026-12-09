@@ -1,0 +1,2126 @@
+{
+  "generated_at_utc": "2026-12-09T23:31:34",
+  "query_count": 19,
+  "failed_queries": [],
+  "queries": {
+    "total_revenue": {
+      "name": "total_revenue",
+      "description": "Total revenue across all order lines (USD).",
+      "columns": [
+        "total_revenue",
+        "order_lines"
+      ],
+      "row_count": 1,
+      "rows": [
+        {
+          "total_revenue": 2326534.3543,
+          "order_lines": 10194
+        }
+      ],
+      "error": null
+    },
+    "total_profit": {
+      "name": "total_profit",
+      "description": "Total profit across all order lines (USD). Negative values are preserved.",
+      "columns": [
+        "total_profit",
+        "loss_making_lines"
+      ],
+      "row_count": 1,
+      "rows": [
+        {
+          "total_profit": 292296.8146,
+          "loss_making_lines": 1901
+        }
+      ],
+      "error": null
+    },
+    "overall_profit_margin": {
+      "name": "overall_profit_margin",
+      "description": "Profit margin calculated from totals, never as an average of row margins.",
+      "columns": [
+        "profit_margin_pct"
+      ],
+      "row_count": 1,
+      "rows": [
+        {
+          "profit_margin_pct": 12.563615
+        }
+      ],
+      "error": null
+    },
+    "distinct_orders": {
+      "name": "distinct_orders",
+      "description": "Count of distinct order identifiers (repeated order lines are not double counted).",
+      "columns": [
+        "total_orders"
+      ],
+      "row_count": 1,
+      "rows": [
+        {
+          "total_orders": 5111
+        }
+      ],
+      "error": null
+    },
+    "average_order_value": {
+      "name": "average_order_value",
+      "description": "Average order value = total revenue / distinct orders.",
+      "columns": [
+        "average_order_value"
+      ],
+      "row_count": 1,
+      "rows": [
+        {
+          "average_order_value": 455.2014
+        }
+      ],
+      "error": null
+    },
+    "units_sold": {
+      "name": "units_sold",
+      "description": "Total units sold and distinct customers.",
+      "columns": [
+        "units_sold",
+        "unique_customers"
+      ],
+      "row_count": 1,
+      "rows": [
+        {
+          "units_sold": 38654,
+          "unique_customers": 804
+        }
+      ],
+      "error": null
+    },
+    "monthly_revenue": {
+      "name": "monthly_revenue",
+      "description": "Monthly revenue, profit, order volume and margin.",
+      "columns": [
+        "year_month",
+        "revenue",
+        "profit",
+        "orders",
+        "units",
+        "profit_margin_pct"
+      ],
+      "row_count": 48,
+      "rows": [
+        {
+          "year_month": "2023-01",
+          "revenue": 14518.055,
+          "profit": 2539.3907,
+          "orders": 33,
+          "units": 306,
+          "profit_margin_pct": 17.49126
+        },
+        {
+          "year_month": "2023-02",
+          "revenue": 4519.892,
+          "profit": 862.3084,
+          "orders": 28,
+          "units": 159,
+          "profit_margin_pct": 19.078075
+        },
+        {
+          "year_month": "2023-03",
+          "revenue": 56933.909,
+          "profit": 693.4499,
+          "orders": 72,
+          "units": 597,
+          "profit_margin_pct": 1.217991
+        },
+        {
+          "year_month": "2023-04",
+          "revenue": 28295.345,
+          "profit": 3488.8352,
+          "orders": 66,
+          "units": 536,
+          "profit_margin_pct": 12.330068
+        },
+        {
+          "year_month": "2023-05",
+          "revenue": 26319.767,
+          "profit": 3196.3918,
+          "orders": 72,
+          "units": 504,
+          "profit_margin_pct": 12.144453
+        },
+        {
+          "year_month": "2023-06",
+          "revenue": 34669.4796,
+          "profit": 4999.7594,
+          "orders": 67,
+          "units": 524,
+          "profit_margin_pct": 14.421213
+        },
+        {
+          "year_month": "2023-07",
+          "revenue": 33946.393,
+          "profit": -841.4826,
+          "orders": 65,
+          "units": 550,
+          "profit_margin_pct": -2.478857
+        },
+        {
+          "year_month": "2023-08",
+          "revenue": 28918.3385,
+          "profit": 5765.225,
+          "orders": 75,
+          "units": 624,
+          "profit_margin_pct": 19.936225
+        },
+        {
+          "year_month": "2023-09",
+          "revenue": 82670.4288,
+          "profit": 8593.6302,
+          "orders": 134,
+          "units": 1015,
+          "profit_margin_pct": 10.395047
+        },
+        {
+          "year_month": "2023-10",
+          "revenue": 32413.339,
+          "profit": 3469.1749,
+          "orders": 81,
+          "units": 605,
+          "profit_margin_pct": 10.702924
+        },
+        {
+          "year_month": "2023-11",
+          "revenue": 78826.9567,
+          "profit": 9362.9557,
+          "orders": 152,
+          "units": 1235,
+          "profit_margin_pct": 11.87786
+        },
+        {
+          "year_month": "2023-12",
+          "revenue": 72008.3085,
+          "profit": 9554.6571,
+          "orders": 150,
+          "units": 1158,
+          "profit_margin_pct": 13.268826
+        },
+        {
+          "year_month": "2024-01",
+          "revenue": 18461.9156,
+          "profit": -3189.803,
+          "orders": 31,
+          "units": 260,
+          "profit_margin_pct": -17.277747
+        },
+        {
+          "year_month": "2024-02",
+          "revenue": 11951.411,
+          "profit": 2813.8508,
+          "orders": 36,
+          "units": 239,
+          "profit_margin_pct": 23.544089
+        },
+        {
+          "year_month": "2024-03",
+          "revenue": 39978.628,
+          "profit": 9930.6134,
+          "orders": 81,
+          "units": 528,
+          "profit_margin_pct": 24.839805
+        },
+        {
+          "year_month": "2024-04",
+          "revenue": 34195.2085,
+          "profit": 4187.4962,
+          "orders": 72,
+          "units": 543,
+          "profit_margin_pct": 12.245857
+        },
+        {
+          "year_month": "2024-05",
+          "revenue": 30246.9465,
+          "profit": 4677.137,
+          "orders": 75,
+          "units": 595,
+          "profit_margin_pct": 15.463171
+        },
+        {
+          "year_month": "2024-06",
+          "revenue": 24797.292,
+          "profit": 3335.5572,
+          "orders": 68,
+          "units": 486,
+          "profit_margin_pct": 13.451296
+        },
+        {
+          "year_month": "2024-07",
+          "revenue": 28765.325,
+          "profit": 3288.6483,
+          "orders": 66,
+          "units": 557,
+          "profit_margin_pct": 11.432683
+        },
+        {
+          "year_month": "2024-08",
+          "revenue": 37057.0042,
+          "profit": 5371.6274,
+          "orders": 69,
+          "units": 603,
+          "profit_margin_pct": 14.495579
+        },
+        {
+          "year_month": "2024-09",
+          "revenue": 64627.046,
+          "profit": 8220.0251,
+          "orders": 142,
+          "units": 1090,
+          "profit_margin_pct": 12.719172
+        },
+        {
+          "year_month": "2024-10",
+          "revenue": 31407.1335,
+          "profit": 2817.966,
+          "orders": 88,
+          "units": 632,
+          "profit_margin_pct": 8.972376
+        },
+        {
+          "year_month": "2024-11",
+          "revenue": 75972.5635,
+          "profit": 12474.7884,
+          "orders": 158,
+          "units": 1310,
+          "profit_margin_pct": 16.420123
+        },
+        {
+          "year_month": "2024-12",
+          "revenue": 75532.5572,
+          "profit": 8093.0627,
+          "orders": 167,
+          "units": 1243,
+          "profit_margin_pct": 10.714668
+        },
+        {
+          "year_month": "2025-01",
+          "revenue": 18830.331,
+          "profit": 2916.0233,
+          "orders": 50,
+          "units": 382,
+          "profit_margin_pct": 15.485778
+        },
+        {
+          "year_month": "2025-02",
+          "revenue": 22978.815,
+          "profit": 5004.5795,
+          "orders": 45,
+          "units": 306,
+          "profit_margin_pct": 21.779102
+        },
+        {
+          "year_month": "2025-03",
+          "revenue": 53031.069,
+          "profit": 3707.8862,
+          "orders": 88,
+          "units": 592,
+          "profit_margin_pct": 6.991913
+        },
+        {
+          "year_month": "2025-04",
+          "revenue": 38829.159,
+          "profit": 2991.6609,
+          "orders": 90,
+          "units": 640,
+          "profit_margin_pct": 7.704676
+        },
+        {
+          "year_month": "2025-05",
+          "revenue": 57042.838,
+          "profit": 8676.6964,
+          "orders": 109,
+          "units": 875,
+          "profit_margin_pct": 15.210843
+        },
+        {
+          "year_month": "2025-06",
+          "revenue": 40937.148,
+          "profit": 4926.3194,
+          "orders": 100,
+          "units": 768,
+          "profit_margin_pct": 12.033861
+        },
+        {
+          "year_month": "2025-07",
+          "revenue": 40300.499,
+          "profit": 4559.8827,
+          "orders": 97,
+          "units": 774,
+          "profit_margin_pct": 11.314705
+        },
+        {
+          "year_month": "2025-08",
+          "revenue": 31716.8143,
+          "profit": 2317.4993,
+          "orders": 91,
+          "units": 704,
+          "profit_margin_pct": 7.306848
+        },
+        {
+          "year_month": "2025-09",
+          "revenue": 73521.6629,
+          "profit": 9370.1031,
+          "orders": 195,
+          "units": 1325,
+          "profit_margin_pct": 12.744683
+        },
+        {
+          "year_month": "2025-10",
+          "revenue": 59831.001,
+          "profit": 16256.8422,
+          "orders": 107,
+          "units": 770,
+          "profit_margin_pct": 27.171269
+        },
+        {
+          "year_month": "2025-11",
+          "revenue": 79411.9658,
+          "profit": 4011.4075,
+          "orders": 183,
+          "units": 1406,
+          "profit_margin_pct": 5.051389
+        },
+        {
+          "year_month": "2025-12",
+          "revenue": 97502.277,
+          "profit": 17926.3013,
+          "orders": 185,
+          "units": 1476,
+          "profit_margin_pct": 18.385521
+        },
+        {
+          "year_month": "2026-01",
+          "revenue": 44259.214,
+          "profit": 7231.6391,
+          "orders": 71,
+          "units": 621,
+          "profit_margin_pct": 16.339285
+        },
+        {
+          "year_month": "2026-02",
+          "revenue": 20301.1334,
+          "profit": 1613.872,
+          "orders": 53,
+          "units": 363,
+          "profit_margin_pct": 7.949665
+        },
+        {
+          "year_month": "2026-03",
+          "revenue": 60728.4808,
+          "profit": 15013.091,
+          "orders": 121,
+          "units": 914,
+          "profit_margin_pct": 24.721664
+        },
+        {
+          "year_month": "2026-04",
+          "revenue": 36779.0361,
+          "profit": 957.53,
+          "orders": 117,
+          "units": 736,
+          "profit_margin_pct": 2.603467
+        },
+        {
+          "year_month": "2026-05",
+          "revenue": 45155.4822,
+          "profit": 6299.8072,
+          "orders": 121,
+          "units": 901,
+          "profit_margin_pct": 13.951367
+        },
+        {
+          "year_month": "2026-06",
+          "revenue": 53056.0777,
+          "profit": 8246.5707,
+          "orders": 134,
+          "units": 934,
+          "profit_margin_pct": 15.543122
+        },
+        {
+          "year_month": "2026-07",
+          "revenue": 45989.496,
+          "profit": 7006.5012,
+          "orders": 112,
+          "units": 856,
+          "profit_margin_pct": 15.235003
+        },
+        {
+          "year_month": "2026-08",
+          "revenue": 64129.758,
+          "profit": 9488.0722,
+          "orders": 114,
+          "units": 899,
+          "profit_margin_pct": 14.795116
+        },
+        {
+          "year_month": "2026-09",
+          "revenue": 88064.532,
+          "profit": 11050.8024,
+          "orders": 231,
+          "units": 1685,
+          "profit_margin_pct": 12.548528
+        },
+        {
+          "year_month": "2026-10",
+          "revenue": 83474.7832,
+          "profit": 10670.5312,
+          "orders": 151,
+          "units": 1166,
+          "profit_margin_pct": 12.78294
+        },
+        {
+          "year_month": "2026-11",
+          "revenue": 118454.505,
+          "profit": 9692.1037,
+          "orders": 262,
+          "units": 1842,
+          "profit_margin_pct": 8.182132
+        },
+        {
+          "year_month": "2026-12",
+          "revenue": 85175.0328,
+          "profit": 8655.8269,
+          "orders": 236,
+          "units": 1820,
+          "profit_margin_pct": 10.162399
+        }
+      ],
+      "error": null
+    },
+    "monthly_profit": {
+      "name": "monthly_profit",
+      "description": "Monthly profit with month-over-month growth using a window function.",
+      "columns": [
+        "year_month",
+        "revenue",
+        "profit",
+        "previous_month_profit",
+        "profit_mom_growth_pct"
+      ],
+      "row_count": 48,
+      "rows": [
+        {
+          "year_month": "2023-01",
+          "revenue": 14518.055,
+          "profit": 2539.3907,
+          "previous_month_profit": null,
+          "profit_mom_growth_pct": null
+        },
+        {
+          "year_month": "2023-02",
+          "revenue": 4519.892,
+          "profit": 862.3084,
+          "previous_month_profit": 2539.3907,
+          "profit_mom_growth_pct": -66.0427
+        },
+        {
+          "year_month": "2023-03",
+          "revenue": 56933.909,
+          "profit": 693.4499,
+          "previous_month_profit": 862.3084,
+          "profit_mom_growth_pct": -19.5821
+        },
+        {
+          "year_month": "2023-04",
+          "revenue": 28295.345,
+          "profit": 3488.8352,
+          "previous_month_profit": 693.4499,
+          "profit_mom_growth_pct": 403.1128
+        },
+        {
+          "year_month": "2023-05",
+          "revenue": 26319.767,
+          "profit": 3196.3918,
+          "previous_month_profit": 3488.8352,
+          "profit_mom_growth_pct": -8.3823
+        },
+        {
+          "year_month": "2023-06",
+          "revenue": 34669.4796,
+          "profit": 4999.7594,
+          "previous_month_profit": 3196.3918,
+          "profit_mom_growth_pct": 56.4189
+        },
+        {
+          "year_month": "2023-07",
+          "revenue": 33946.393,
+          "profit": -841.4826,
+          "previous_month_profit": 4999.7594,
+          "profit_mom_growth_pct": -116.8305
+        },
+        {
+          "year_month": "2023-08",
+          "revenue": 28918.3385,
+          "profit": 5765.225,
+          "previous_month_profit": -841.4826,
+          "profit_mom_growth_pct": 785.1271
+        },
+        {
+          "year_month": "2023-09",
+          "revenue": 82670.4288,
+          "profit": 8593.6302,
+          "previous_month_profit": 5765.225,
+          "profit_mom_growth_pct": 49.0598
+        },
+        {
+          "year_month": "2023-10",
+          "revenue": 32413.339,
+          "profit": 3469.1749,
+          "previous_month_profit": 8593.6302,
+          "profit_mom_growth_pct": -59.6309
+        },
+        {
+          "year_month": "2023-11",
+          "revenue": 78826.9567,
+          "profit": 9362.9557,
+          "previous_month_profit": 3469.1749,
+          "profit_mom_growth_pct": 169.89
+        },
+        {
+          "year_month": "2023-12",
+          "revenue": 72008.3085,
+          "profit": 9554.6571,
+          "previous_month_profit": 9362.9557,
+          "profit_mom_growth_pct": 2.0474
+        },
+        {
+          "year_month": "2024-01",
+          "revenue": 18461.9156,
+          "profit": -3189.803,
+          "previous_month_profit": 9554.6571,
+          "profit_mom_growth_pct": -133.3848
+        },
+        {
+          "year_month": "2024-02",
+          "revenue": 11951.411,
+          "profit": 2813.8508,
+          "previous_month_profit": -3189.803,
+          "profit_mom_growth_pct": 188.2139
+        },
+        {
+          "year_month": "2024-03",
+          "revenue": 39978.628,
+          "profit": 9930.6134,
+          "previous_month_profit": 2813.8508,
+          "profit_mom_growth_pct": 252.919
+        },
+        {
+          "year_month": "2024-04",
+          "revenue": 34195.2085,
+          "profit": 4187.4962,
+          "previous_month_profit": 9930.6134,
+          "profit_mom_growth_pct": -57.8325
+        },
+        {
+          "year_month": "2024-05",
+          "revenue": 30246.9465,
+          "profit": 4677.137,
+          "previous_month_profit": 4187.4962,
+          "profit_mom_growth_pct": 11.6929
+        },
+        {
+          "year_month": "2024-06",
+          "revenue": 24797.292,
+          "profit": 3335.5572,
+          "previous_month_profit": 4677.137,
+          "profit_mom_growth_pct": -28.6838
+        },
+        {
+          "year_month": "2024-07",
+          "revenue": 28765.325,
+          "profit": 3288.6483,
+          "previous_month_profit": 3335.5572,
+          "profit_mom_growth_pct": -1.4063
+        },
+        {
+          "year_month": "2024-08",
+          "revenue": 37057.0042,
+          "profit": 5371.6274,
+          "previous_month_profit": 3288.6483,
+          "profit_mom_growth_pct": 63.3385
+        },
+        {
+          "year_month": "2024-09",
+          "revenue": 64627.046,
+          "profit": 8220.0251,
+          "previous_month_profit": 5371.6274,
+          "profit_mom_growth_pct": 53.0267
+        },
+        {
+          "year_month": "2024-10",
+          "revenue": 31407.1335,
+          "profit": 2817.966,
+          "previous_month_profit": 8220.0251,
+          "profit_mom_growth_pct": -65.7183
+        },
+        {
+          "year_month": "2024-11",
+          "revenue": 75972.5635,
+          "profit": 12474.7884,
+          "previous_month_profit": 2817.966,
+          "profit_mom_growth_pct": 342.6877
+        },
+        {
+          "year_month": "2024-12",
+          "revenue": 75532.5572,
+          "profit": 8093.0627,
+          "previous_month_profit": 12474.7884,
+          "profit_mom_growth_pct": -35.1246
+        },
+        {
+          "year_month": "2025-01",
+          "revenue": 18830.331,
+          "profit": 2916.0233,
+          "previous_month_profit": 8093.0627,
+          "profit_mom_growth_pct": -63.9689
+        },
+        {
+          "year_month": "2025-02",
+          "revenue": 22978.815,
+          "profit": 5004.5795,
+          "previous_month_profit": 2916.0233,
+          "profit_mom_growth_pct": 71.6234
+        },
+        {
+          "year_month": "2025-03",
+          "revenue": 53031.069,
+          "profit": 3707.8862,
+          "previous_month_profit": 5004.5795,
+          "profit_mom_growth_pct": -25.9101
+        },
+        {
+          "year_month": "2025-04",
+          "revenue": 38829.159,
+          "profit": 2991.6609,
+          "previous_month_profit": 3707.8862,
+          "profit_mom_growth_pct": -19.3163
+        },
+        {
+          "year_month": "2025-05",
+          "revenue": 57042.838,
+          "profit": 8676.6964,
+          "previous_month_profit": 2991.6609,
+          "profit_mom_growth_pct": 190.0294
+        },
+        {
+          "year_month": "2025-06",
+          "revenue": 40937.148,
+          "profit": 4926.3194,
+          "previous_month_profit": 8676.6964,
+          "profit_mom_growth_pct": -43.2236
+        },
+        {
+          "year_month": "2025-07",
+          "revenue": 40300.499,
+          "profit": 4559.8827,
+          "previous_month_profit": 4926.3194,
+          "profit_mom_growth_pct": -7.4383
+        },
+        {
+          "year_month": "2025-08",
+          "revenue": 31716.8143,
+          "profit": 2317.4993,
+          "previous_month_profit": 4559.8827,
+          "profit_mom_growth_pct": -49.1763
+        },
+        {
+          "year_month": "2025-09",
+          "revenue": 73521.6629,
+          "profit": 9370.1031,
+          "previous_month_profit": 2317.4993,
+          "profit_mom_growth_pct": 304.3196
+        },
+        {
+          "year_month": "2025-10",
+          "revenue": 59831.001,
+          "profit": 16256.8422,
+          "previous_month_profit": 9370.1031,
+          "profit_mom_growth_pct": 73.4969
+        },
+        {
+          "year_month": "2025-11",
+          "revenue": 79411.9658,
+          "profit": 4011.4075,
+          "previous_month_profit": 16256.8422,
+          "profit_mom_growth_pct": -75.3248
+        },
+        {
+          "year_month": "2025-12",
+          "revenue": 97502.277,
+          "profit": 17926.3013,
+          "previous_month_profit": 4011.4075,
+          "profit_mom_growth_pct": 346.8831
+        },
+        {
+          "year_month": "2026-01",
+          "revenue": 44259.214,
+          "profit": 7231.6391,
+          "previous_month_profit": 17926.3013,
+          "profit_mom_growth_pct": -59.6591
+        },
+        {
+          "year_month": "2026-02",
+          "revenue": 20301.1334,
+          "profit": 1613.872,
+          "previous_month_profit": 7231.6391,
+          "profit_mom_growth_pct": -77.6832
+        },
+        {
+          "year_month": "2026-03",
+          "revenue": 60728.4808,
+          "profit": 15013.091,
+          "previous_month_profit": 1613.872,
+          "profit_mom_growth_pct": 830.2529
+        },
+        {
+          "year_month": "2026-04",
+          "revenue": 36779.0361,
+          "profit": 957.53,
+          "previous_month_profit": 15013.091,
+          "profit_mom_growth_pct": -93.622
+        },
+        {
+          "year_month": "2026-05",
+          "revenue": 45155.4822,
+          "profit": 6299.8072,
+          "previous_month_profit": 957.53,
+          "profit_mom_growth_pct": 557.9227
+        },
+        {
+          "year_month": "2026-06",
+          "revenue": 53056.0777,
+          "profit": 8246.5707,
+          "previous_month_profit": 6299.8072,
+          "profit_mom_growth_pct": 30.902
+        },
+        {
+          "year_month": "2026-07",
+          "revenue": 45989.496,
+          "profit": 7006.5012,
+          "previous_month_profit": 8246.5707,
+          "profit_mom_growth_pct": -15.0374
+        },
+        {
+          "year_month": "2026-08",
+          "revenue": 64129.758,
+          "profit": 9488.0722,
+          "previous_month_profit": 7006.5012,
+          "profit_mom_growth_pct": 35.4181
+        },
+        {
+          "year_month": "2026-09",
+          "revenue": 88064.532,
+          "profit": 11050.8024,
+          "previous_month_profit": 9488.0722,
+          "profit_mom_growth_pct": 16.4705
+        },
+        {
+          "year_month": "2026-10",
+          "revenue": 83474.7832,
+          "profit": 10670.5312,
+          "previous_month_profit": 11050.8024,
+          "profit_mom_growth_pct": -3.4411
+        },
+        {
+          "year_month": "2026-11",
+          "revenue": 118454.505,
+          "profit": 9692.1037,
+          "previous_month_profit": 10670.5312,
+          "profit_mom_growth_pct": -9.1694
+        },
+        {
+          "year_month": "2026-12",
+          "revenue": 85175.0328,
+          "profit": 8655.8269,
+          "previous_month_profit": 9692.1037,
+          "profit_mom_growth_pct": -10.692
+        }
+      ],
+      "error": null
+    },
+    "yearly_revenue_growth": {
+      "name": "yearly_revenue_growth",
+      "description": "Year-over-year revenue growth using the LAG window function.",
+      "columns": [
+        "order_year",
+        "revenue",
+        "profit",
+        "previous_year_revenue",
+        "revenue_yoy_growth_pct"
+      ],
+      "row_count": 4,
+      "rows": [
+        {
+          "order_year": 2023,
+          "revenue": 494040.2121,
+          "profit": 51684.2957,
+          "previous_year_revenue": null,
+          "revenue_yoy_growth_pct": null
+        },
+        {
+          "order_year": 2024,
+          "revenue": 472993.031,
+          "profit": 62020.9695,
+          "previous_year_revenue": 494040.2121,
+          "revenue_yoy_growth_pct": -4.2602
+        },
+        {
+          "order_year": 2025,
+          "revenue": 613933.58,
+          "profit": 82665.2018,
+          "previous_year_revenue": 472993.031,
+          "revenue_yoy_growth_pct": 29.7976
+        },
+        {
+          "order_year": 2026,
+          "revenue": 745567.5312,
+          "profit": 95926.3476,
+          "previous_year_revenue": 613933.58,
+          "revenue_yoy_growth_pct": 21.4411
+        }
+      ],
+      "error": null
+    },
+    "regional_performance": {
+      "name": "regional_performance",
+      "description": "Revenue and profitability by sales region, with each region's share of revenue.",
+      "columns": [
+        "region",
+        "states",
+        "orders",
+        "revenue",
+        "profit",
+        "profit_margin_pct",
+        "revenue_share_pct"
+      ],
+      "row_count": 4,
+      "rows": [
+        {
+          "region": "West",
+          "states": 14,
+          "orders": 1635,
+          "revenue": 739813.6085,
+          "profit": 110798.817,
+          "profit_margin_pct": 14.976585,
+          "revenue_share_pct": 31.799
+        },
+        {
+          "region": "East",
+          "states": 20,
+          "orders": 1475,
+          "revenue": 691828.168,
+          "profit": 94883.2603,
+          "profit_margin_pct": 13.714859,
+          "revenue_share_pct": 29.7364
+        },
+        {
+          "region": "Central",
+          "states": 14,
+          "orders": 1179,
+          "revenue": 503170.6728,
+          "profit": 39865.307,
+          "profit_margin_pct": 7.92282,
+          "revenue_share_pct": 21.6275
+        },
+        {
+          "region": "South",
+          "states": 11,
+          "orders": 822,
+          "revenue": 391721.905,
+          "profit": 46749.4303,
+          "profit_margin_pct": 11.934342,
+          "revenue_share_pct": 16.8371
+        }
+      ],
+      "error": null
+    },
+    "category_performance": {
+      "name": "category_performance",
+      "description": "Revenue, profit and margin by product category.",
+      "columns": [
+        "category",
+        "orders",
+        "units",
+        "revenue",
+        "profit",
+        "profit_margin_pct"
+      ],
+      "row_count": 3,
+      "rows": [
+        {
+          "category": "Technology",
+          "orders": 1560,
+          "units": 7017,
+          "revenue": 839893.279,
+          "profit": 146543.3756,
+          "profit_margin_pct": 17.447857
+        },
+        {
+          "category": "Furniture",
+          "orders": 1819,
+          "units": 8369,
+          "revenue": 754747.7613,
+          "profit": 19729.9956,
+          "profit_margin_pct": 2.614118
+        },
+        {
+          "category": "Office Supplies",
+          "orders": 3812,
+          "units": 23268,
+          "revenue": 731893.314,
+          "profit": 126023.4434,
+          "profit_margin_pct": 17.218827
+        }
+      ],
+      "error": null
+    },
+    "sub_category_performance": {
+      "name": "sub_category_performance",
+      "description": "Revenue, profit and margin by sub-category within its category.",
+      "columns": [
+        "category",
+        "sub_category",
+        "orders",
+        "units",
+        "revenue",
+        "profit",
+        "profit_margin_pct"
+      ],
+      "row_count": 17,
+      "rows": [
+        {
+          "category": "Technology",
+          "sub_category": "Copiers",
+          "orders": 70,
+          "units": 242,
+          "revenue": 150745.29,
+          "profit": 56093.9365,
+          "profit_margin_pct": 37.211071
+        },
+        {
+          "category": "Technology",
+          "sub_category": "Phones",
+          "orders": 826,
+          "units": 3357,
+          "revenue": 331842.64,
+          "profit": 45050.8265,
+          "profit_margin_pct": 13.575961
+        },
+        {
+          "category": "Technology",
+          "sub_category": "Accessories",
+          "orders": 718,
+          "units": 2976,
+          "revenue": 167380.318,
+          "profit": 41936.6357,
+          "profit_margin_pct": 25.0547
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Paper",
+          "orders": 1205,
+          "units": 5207,
+          "revenue": 79540.538,
+          "profit": 34511.507,
+          "profit_margin_pct": 43.388576
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Binders",
+          "orders": 1339,
+          "units": 6071,
+          "revenue": 207354.881,
+          "profit": 31426.1003,
+          "profit_margin_pct": 15.155708
+        },
+        {
+          "category": "Furniture",
+          "sub_category": "Chairs",
+          "orders": 591,
+          "units": 2431,
+          "revenue": 335768.249,
+          "profit": 27223.5323,
+          "profit_margin_pct": 8.107834
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Storage",
+          "orders": 787,
+          "units": 3191,
+          "revenue": 224644.554,
+          "profit": 21285.1115,
+          "profit_margin_pct": 9.475018
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Appliances",
+          "orders": 459,
+          "units": 1750,
+          "revenue": 108213.185,
+          "profit": 18329.4844,
+          "profit_margin_pct": 16.93831
+        },
+        {
+          "category": "Furniture",
+          "sub_category": "Furnishings",
+          "orders": 919,
+          "units": 3799,
+          "revenue": 95598.126,
+          "profit": 13891.743,
+          "profit_margin_pct": 14.531397
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Envelopes",
+          "orders": 251,
+          "units": 914,
+          "revenue": 16528.362,
+          "profit": 6988.0247,
+          "profit_margin_pct": 42.278991
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Art",
+          "orders": 756,
+          "units": 3092,
+          "revenue": 27659.014,
+          "profit": 6653.1962,
+          "profit_margin_pct": 24.054351
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Labels",
+          "orders": 348,
+          "units": 1410,
+          "revenue": 12695.042,
+          "profit": 5572.778,
+          "profit_margin_pct": 43.897279
+        },
+        {
+          "category": "Technology",
+          "sub_category": "Machines",
+          "orders": 114,
+          "units": 442,
+          "revenue": 189925.031,
+          "profit": 3461.9769,
+          "profit_margin_pct": 1.822812
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Fasteners",
+          "orders": 226,
+          "units": 980,
+          "revenue": 8532.24,
+          "profit": 2428.6358,
+          "profit_margin_pct": 28.464223
+        },
+        {
+          "category": "Office Supplies",
+          "sub_category": "Supplies",
+          "orders": 189,
+          "units": 653,
+          "revenue": 46725.498,
+          "profit": -1171.3945,
+          "profit_margin_pct": -2.506971
+        },
+        {
+          "category": "Furniture",
+          "sub_category": "Bookcases",
+          "orders": 228,
+          "units": 878,
+          "revenue": 115361.2043,
+          "profit": -3632.0736,
+          "profit_margin_pct": -3.148436
+        },
+        {
+          "category": "Furniture",
+          "sub_category": "Tables",
+          "orders": 314,
+          "units": 1261,
+          "revenue": 208020.182,
+          "profit": -17753.2061,
+          "profit_margin_pct": -8.534367
+        }
+      ],
+      "error": null
+    },
+    "top_profitable_products": {
+      "name": "top_profitable_products",
+      "description": "Ten products generating the most profit.",
+      "columns": [
+        "product_name",
+        "category",
+        "sub_category",
+        "revenue",
+        "profit",
+        "units",
+        "profit_margin_pct"
+      ],
+      "row_count": 10,
+      "rows": [
+        {
+          "product_name": "Canon imageCLASS 2200 Advanced Copier",
+          "category": "Technology",
+          "sub_category": "Copiers",
+          "revenue": 61599.824,
+          "profit": 25199.928,
+          "units": 20,
+          "profit_margin_pct": 40.909091
+        },
+        {
+          "product_name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+          "category": "Office Supplies",
+          "sub_category": "Binders",
+          "revenue": 27453.384,
+          "profit": 7753.039,
+          "units": 31,
+          "profit_margin_pct": 28.240741
+        },
+        {
+          "product_name": "Hewlett Packard LaserJet 3310 Copier",
+          "category": "Technology",
+          "sub_category": "Copiers",
+          "revenue": 18839.686,
+          "profit": 6983.8836,
+          "units": 38,
+          "profit_margin_pct": 37.070064
+        },
+        {
+          "product_name": "Canon PC1060 Personal Laser Copier",
+          "category": "Technology",
+          "sub_category": "Copiers",
+          "revenue": 11619.834,
+          "profit": 4570.9347,
+          "units": 19,
+          "profit_margin_pct": 39.337349
+        },
+        {
+          "product_name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 18374.895,
+          "profit": 4094.9766,
+          "units": 12,
+          "profit_margin_pct": 22.285714
+        },
+        {
+          "product_name": "Ativa V4110MDD Micro-Cut Shredder",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 7699.89,
+          "profit": 3772.9461,
+          "units": 11,
+          "profit_margin_pct": 49.0
+        },
+        {
+          "product_name": "3D Systems Cube Printer, 2nd Generation, Magenta",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 14299.89,
+          "profit": 3717.9714,
+          "units": 11,
+          "profit_margin_pct": 26.0
+        },
+        {
+          "product_name": "Plantronics Savi W720 Multi-Device Wireless Headset System",
+          "category": "Technology",
+          "sub_category": "Accessories",
+          "revenue": 9367.29,
+          "profit": 3696.282,
+          "units": 24,
+          "profit_margin_pct": 39.459459
+        },
+        {
+          "product_name": "Ibico EPK-21 Electric Binding System",
+          "category": "Office Supplies",
+          "sub_category": "Binders",
+          "revenue": 15875.916,
+          "profit": 3345.2823,
+          "units": 13,
+          "profit_margin_pct": 21.071429
+        },
+        {
+          "product_name": "Zebra ZM400 Thermal Label Printer",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 6965.7,
+          "profit": 3343.536,
+          "units": 6,
+          "profit_margin_pct": 48.0
+        }
+      ],
+      "error": null
+    },
+    "largest_loss_making_products": {
+      "name": "largest_loss_making_products",
+      "description": "Ten products with the largest cumulative losses (negative profit preserved).",
+      "columns": [
+        "product_name",
+        "category",
+        "sub_category",
+        "revenue",
+        "profit",
+        "units",
+        "loss_lines"
+      ],
+      "row_count": 10,
+      "rows": [
+        {
+          "product_name": "Cubify CubeX 3D Printer Double Head Print",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 11099.963,
+          "profit": -8879.9704,
+          "units": 9,
+          "loss_lines": 2
+        },
+        {
+          "product_name": "Lexmark MX611dhe Monochrome Laser Printer",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 16829.901,
+          "profit": -4589.973,
+          "units": 18,
+          "loss_lines": 3
+        },
+        {
+          "product_name": "Cubify CubeX 3D Printer Triple Head Print",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 7999.98,
+          "profit": -3839.9904,
+          "units": 4,
+          "loss_lines": 1
+        },
+        {
+          "product_name": "Chromcraft Bull-Nose Wood Oval Conference Tables & Bases",
+          "category": "Furniture",
+          "sub_category": "Tables",
+          "revenue": 9917.64,
+          "profit": -2876.1156,
+          "units": 27,
+          "loss_lines": 4
+        },
+        {
+          "product_name": "Bush Advantage Collection Racetrack Conference Table",
+          "category": "Furniture",
+          "sub_category": "Tables",
+          "revenue": 9544.725,
+          "profit": -1934.3976,
+          "units": 33,
+          "loss_lines": 6
+        },
+        {
+          "product_name": "GBC DocuBind P400 Electric Binding System",
+          "category": "Office Supplies",
+          "sub_category": "Binders",
+          "revenue": 17965.068,
+          "profit": -1878.1662,
+          "units": 27,
+          "loss_lines": 3
+        },
+        {
+          "product_name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+          "category": "Technology",
+          "sub_category": "Machines",
+          "revenue": 22638.48,
+          "profit": -1811.0784,
+          "units": 6,
+          "loss_lines": 1
+        },
+        {
+          "product_name": "Martin Yale Chadless Opener Electric Letter Opener",
+          "category": "Office Supplies",
+          "sub_category": "Supplies",
+          "revenue": 16656.2,
+          "profit": -1299.1836,
+          "units": 22,
+          "loss_lines": 3
+        },
+        {
+          "product_name": "Balt Solid Wood Round Tables",
+          "category": "Furniture",
+          "sub_category": "Tables",
+          "revenue": 6518.754,
+          "profit": -1201.0581,
+          "units": 19,
+          "loss_lines": 2
+        },
+        {
+          "product_name": "BoxOffice By Design Rectangular and Half-Moon Meeting Room Tables",
+          "category": "Furniture",
+          "sub_category": "Tables",
+          "revenue": 1706.25,
+          "profit": -1148.4375,
+          "units": 15,
+          "loss_lines": 3
+        }
+      ],
+      "error": null
+    },
+    "discount_band_profitability": {
+      "name": "discount_band_profitability",
+      "description": "Profitability by discount band, ordered from no discount to deep discounts.",
+      "columns": [
+        "discount_band",
+        "orders",
+        "units",
+        "revenue",
+        "profit",
+        "avg_discount_pct",
+        "profit_margin_pct"
+      ],
+      "row_count": 5,
+      "rows": [
+        {
+          "discount_band": "0% (No Discount)",
+          "orders": 2714,
+          "units": 18770,
+          "revenue": 1105323.79,
+          "profit": 326718.5872,
+          "avg_discount_pct": 0.0,
+          "profit_margin_pct": 29.558632
+        },
+        {
+          "discount_band": "1-20%",
+          "orders": 2541,
+          "units": 14431,
+          "revenue": 856450.4145,
+          "profit": 101598.9132,
+          "avg_discount_pct": 19.6834,
+          "profit_margin_pct": 11.86279
+        },
+        {
+          "discount_band": "21-40%",
+          "orders": 404,
+          "units": 1749,
+          "revenue": 235465.2838,
+          "profit": -35990.9575,
+          "avg_discount_pct": 34.5776,
+          "profit_margin_pct": -15.285038
+        },
+        {
+          "discount_band": "41-60%",
+          "orders": 206,
+          "units": 840,
+          "revenue": 71509.454,
+          "profit": -29163.8864,
+          "avg_discount_pct": 56.3496,
+          "profit_margin_pct": -40.78326
+        },
+        {
+          "discount_band": "61%+",
+          "orders": 600,
+          "units": 2864,
+          "revenue": 57785.412,
+          "profit": -70865.8419,
+          "avg_discount_pct": 74.1517,
+          "profit_margin_pct": -122.636215
+        }
+      ],
+      "error": null
+    },
+    "customer_segment_performance": {
+      "name": "customer_segment_performance",
+      "description": "Revenue and profitability by customer segment.",
+      "columns": [
+        "segment",
+        "customers",
+        "orders",
+        "revenue",
+        "profit",
+        "average_order_value",
+        "profit_margin_pct"
+      ],
+      "row_count": 3,
+      "rows": [
+        {
+          "segment": "Consumer",
+          "customers": 416,
+          "orders": 2628,
+          "revenue": 1170659.787,
+          "profit": 136371.4463,
+          "average_order_value": 445.4565,
+          "profit_margin_pct": 11.64911
+        },
+        {
+          "segment": "Corporate",
+          "customers": 239,
+          "orders": 1552,
+          "revenue": 715806.1348,
+          "profit": 94249.64,
+          "average_order_value": 461.2153,
+          "profit_margin_pct": 13.166923
+        },
+        {
+          "segment": "Home Office",
+          "customers": 149,
+          "orders": 931,
+          "revenue": 440068.4325,
+          "profit": 61675.7283,
+          "average_order_value": 472.6836,
+          "profit_margin_pct": 14.015031
+        }
+      ],
+      "error": null
+    },
+    "top_customers_by_revenue": {
+      "name": "top_customers_by_revenue",
+      "description": "Ten customers with the highest revenue.",
+      "columns": [
+        "customer_id",
+        "customer_name",
+        "segment",
+        "orders",
+        "revenue",
+        "profit",
+        "profit_margin_pct"
+      ],
+      "row_count": 10,
+      "rows": [
+        {
+          "customer_id": "SM-20320",
+          "customer_name": "Sean Miller",
+          "segment": "Home Office",
+          "orders": 5,
+          "revenue": 25043.05,
+          "profit": -1980.7393,
+          "profit_margin_pct": -7.909337
+        },
+        {
+          "customer_id": "TC-20980",
+          "customer_name": "Tamara Chand",
+          "segment": "Corporate",
+          "orders": 5,
+          "revenue": 19052.218,
+          "profit": 8981.3239,
+          "profit_margin_pct": 47.140569
+        },
+        {
+          "customer_id": "RB-19360",
+          "customer_name": "Raymond Buch",
+          "segment": "Consumer",
+          "orders": 6,
+          "revenue": 15117.339,
+          "profit": 6976.0959,
+          "profit_margin_pct": 46.146322
+        },
+        {
+          "customer_id": "TA-21385",
+          "customer_name": "Tom Ashbrook",
+          "segment": "Home Office",
+          "orders": 4,
+          "revenue": 14595.62,
+          "profit": 4703.7883,
+          "profit_margin_pct": 32.227396
+        },
+        {
+          "customer_id": "AB-10105",
+          "customer_name": "Adrian Barton",
+          "segment": "Consumer",
+          "orders": 10,
+          "revenue": 14473.571,
+          "profit": 5444.8055,
+          "profit_margin_pct": 37.61895
+        },
+        {
+          "customer_id": "KL-16645",
+          "customer_name": "Ken Lonsdale",
+          "segment": "Consumer",
+          "orders": 12,
+          "revenue": 14175.229,
+          "profit": 806.855,
+          "profit_margin_pct": 5.692007
+        },
+        {
+          "customer_id": "SC-20095",
+          "customer_name": "Sanjit Chand",
+          "segment": "Consumer",
+          "orders": 9,
+          "revenue": 14142.334,
+          "profit": 5757.4119,
+          "profit_margin_pct": 40.710479
+        },
+        {
+          "customer_id": "HL-15040",
+          "customer_name": "Hunter Lopez",
+          "segment": "Consumer",
+          "orders": 6,
+          "revenue": 12873.298,
+          "profit": 5622.4292,
+          "profit_margin_pct": 43.675127
+        },
+        {
+          "customer_id": "SE-20110",
+          "customer_name": "Sanjit Engle",
+          "segment": "Consumer",
+          "orders": 11,
+          "revenue": 12209.438,
+          "profit": 2650.6769,
+          "profit_margin_pct": 21.710065
+        },
+        {
+          "customer_id": "CC-12370",
+          "customer_name": "Christopher Conant",
+          "segment": "Consumer",
+          "orders": 5,
+          "revenue": 12129.072,
+          "profit": 2177.0493,
+          "profit_margin_pct": 17.949018
+        }
+      ],
+      "error": null
+    },
+    "customer_concentration": {
+      "name": "customer_concentration",
+      "description": "Revenue concentration per customer with running share via window functions.",
+      "columns": [
+        "customer_id",
+        "revenue_rank",
+        "revenue",
+        "cumulative_revenue",
+        "cumulative_revenue_share_pct"
+      ],
+      "row_count": 25,
+      "rows": [
+        {
+          "customer_id": "SM-20320",
+          "revenue_rank": 1,
+          "revenue": 25043.05,
+          "cumulative_revenue": 25043.05,
+          "cumulative_revenue_share_pct": 1.0764
+        },
+        {
+          "customer_id": "TC-20980",
+          "revenue_rank": 2,
+          "revenue": 19052.218,
+          "cumulative_revenue": 44095.268,
+          "cumulative_revenue_share_pct": 1.8953
+        },
+        {
+          "customer_id": "RB-19360",
+          "revenue_rank": 3,
+          "revenue": 15117.339,
+          "cumulative_revenue": 59212.607,
+          "cumulative_revenue_share_pct": 2.5451
+        },
+        {
+          "customer_id": "TA-21385",
+          "revenue_rank": 4,
+          "revenue": 14595.62,
+          "cumulative_revenue": 73808.227,
+          "cumulative_revenue_share_pct": 3.1725
+        },
+        {
+          "customer_id": "AB-10105",
+          "revenue_rank": 5,
+          "revenue": 14473.571,
+          "cumulative_revenue": 88281.798,
+          "cumulative_revenue_share_pct": 3.7946
+        },
+        {
+          "customer_id": "KL-16645",
+          "revenue_rank": 6,
+          "revenue": 14175.229,
+          "cumulative_revenue": 102457.027,
+          "cumulative_revenue_share_pct": 4.4038
+        },
+        {
+          "customer_id": "SC-20095",
+          "revenue_rank": 7,
+          "revenue": 14142.334,
+          "cumulative_revenue": 116599.361,
+          "cumulative_revenue_share_pct": 5.0117
+        },
+        {
+          "customer_id": "HL-15040",
+          "revenue_rank": 8,
+          "revenue": 12873.298,
+          "cumulative_revenue": 129472.659,
+          "cumulative_revenue_share_pct": 5.565
+        },
+        {
+          "customer_id": "SE-20110",
+          "revenue_rank": 9,
+          "revenue": 12209.438,
+          "cumulative_revenue": 141682.097,
+          "cumulative_revenue_share_pct": 6.0898
+        },
+        {
+          "customer_id": "CC-12370",
+          "revenue_rank": 10,
+          "revenue": 12129.072,
+          "cumulative_revenue": 153811.169,
+          "cumulative_revenue_share_pct": 6.6112
+        },
+        {
+          "customer_id": "TS-21370",
+          "revenue_rank": 11,
+          "revenue": 11891.751,
+          "cumulative_revenue": 165702.92,
+          "cumulative_revenue_share_pct": 7.1223
+        },
+        {
+          "customer_id": "GT-14710",
+          "revenue_rank": 12,
+          "revenue": 11820.12,
+          "cumulative_revenue": 177523.04,
+          "cumulative_revenue_share_pct": 7.6304
+        },
+        {
+          "customer_id": "BM-11140",
+          "revenue_rank": 13,
+          "revenue": 11789.63,
+          "cumulative_revenue": 189312.67,
+          "cumulative_revenue_share_pct": 8.1371
+        },
+        {
+          "customer_id": "SV-20365",
+          "revenue_rank": 14,
+          "revenue": 11470.95,
+          "cumulative_revenue": 200783.62,
+          "cumulative_revenue_share_pct": 8.6302
+        },
+        {
+          "customer_id": "CJ-12010",
+          "revenue_rank": 15,
+          "revenue": 11164.974,
+          "cumulative_revenue": 211948.594,
+          "cumulative_revenue_share_pct": 9.1101
+        },
+        {
+          "customer_id": "CL-12565",
+          "revenue_rank": 16,
+          "revenue": 10880.546,
+          "cumulative_revenue": 222829.14,
+          "cumulative_revenue_share_pct": 9.5777
+        },
+        {
+          "customer_id": "ME-17320",
+          "revenue_rank": 17,
+          "revenue": 10663.728,
+          "cumulative_revenue": 233492.868,
+          "cumulative_revenue_share_pct": 10.0361
+        },
+        {
+          "customer_id": "KF-16285",
+          "revenue_rank": 18,
+          "revenue": 10604.266,
+          "cumulative_revenue": 244097.134,
+          "cumulative_revenue_share_pct": 10.4919
+        },
+        {
+          "customer_id": "BS-11365",
+          "revenue_rank": 19,
+          "revenue": 10501.653,
+          "cumulative_revenue": 254598.787,
+          "cumulative_revenue_share_pct": 10.9433
+        },
+        {
+          "customer_id": "JE-15715",
+          "revenue_rank": 20,
+          "revenue": 10461.459,
+          "cumulative_revenue": 265060.246,
+          "cumulative_revenue_share_pct": 11.3929
+        },
+        {
+          "customer_id": "EH-13765",
+          "revenue_rank": 21,
+          "revenue": 10310.88,
+          "cumulative_revenue": 275371.126,
+          "cumulative_revenue_share_pct": 11.8361
+        },
+        {
+          "customer_id": "JL-15835",
+          "revenue_rank": 22,
+          "revenue": 9799.923,
+          "cumulative_revenue": 285171.049,
+          "cumulative_revenue_share_pct": 12.2573
+        },
+        {
+          "customer_id": "GT-14635",
+          "revenue_rank": 23,
+          "revenue": 9351.212,
+          "cumulative_revenue": 294522.261,
+          "cumulative_revenue_share_pct": 12.6593
+        },
+        {
+          "customer_id": "HW-14935",
+          "revenue_rank": 24,
+          "revenue": 9300.254,
+          "cumulative_revenue": 303822.515,
+          "cumulative_revenue_share_pct": 13.059
+        },
+        {
+          "customer_id": "TB-21400",
+          "revenue_rank": 25,
+          "revenue": 9133.99,
+          "cumulative_revenue": 312956.505,
+          "cumulative_revenue_share_pct": 13.4516
+        }
+      ],
+      "error": null
+    },
+    "cumulative_revenue": {
+      "name": "cumulative_revenue",
+      "description": "Monthly revenue with cumulative total and share of overall revenue.",
+      "columns": [
+        "year_month",
+        "revenue",
+        "profit",
+        "cumulative_revenue",
+        "cumulative_share_pct"
+      ],
+      "row_count": 48,
+      "rows": [
+        {
+          "year_month": "2023-01",
+          "revenue": 14518.055,
+          "profit": 2539.3907,
+          "cumulative_revenue": 14518.055,
+          "cumulative_share_pct": 0.624
+        },
+        {
+          "year_month": "2023-02",
+          "revenue": 4519.892,
+          "profit": 862.3084,
+          "cumulative_revenue": 19037.947,
+          "cumulative_share_pct": 0.8183
+        },
+        {
+          "year_month": "2023-03",
+          "revenue": 56933.909,
+          "profit": 693.4499,
+          "cumulative_revenue": 75971.856,
+          "cumulative_share_pct": 3.2655
+        },
+        {
+          "year_month": "2023-04",
+          "revenue": 28295.345,
+          "profit": 3488.8352,
+          "cumulative_revenue": 104267.201,
+          "cumulative_share_pct": 4.4817
+        },
+        {
+          "year_month": "2023-05",
+          "revenue": 26319.767,
+          "profit": 3196.3918,
+          "cumulative_revenue": 130586.968,
+          "cumulative_share_pct": 5.6129
+        },
+        {
+          "year_month": "2023-06",
+          "revenue": 34669.4796,
+          "profit": 4999.7594,
+          "cumulative_revenue": 165256.4476,
+          "cumulative_share_pct": 7.1031
+        },
+        {
+          "year_month": "2023-07",
+          "revenue": 33946.393,
+          "profit": -841.4826,
+          "cumulative_revenue": 199202.8406,
+          "cumulative_share_pct": 8.5622
+        },
+        {
+          "year_month": "2023-08",
+          "revenue": 28918.3385,
+          "profit": 5765.225,
+          "cumulative_revenue": 228121.1791,
+          "cumulative_share_pct": 9.8052
+        },
+        {
+          "year_month": "2023-09",
+          "revenue": 82670.4288,
+          "profit": 8593.6302,
+          "cumulative_revenue": 310791.6079,
+          "cumulative_share_pct": 13.3586
+        },
+        {
+          "year_month": "2023-10",
+          "revenue": 32413.339,
+          "profit": 3469.1749,
+          "cumulative_revenue": 343204.9469,
+          "cumulative_share_pct": 14.7518
+        },
+        {
+          "year_month": "2023-11",
+          "revenue": 78826.9567,
+          "profit": 9362.9557,
+          "cumulative_revenue": 422031.9036,
+          "cumulative_share_pct": 18.1399
+        },
+        {
+          "year_month": "2023-12",
+          "revenue": 72008.3085,
+          "profit": 9554.6571,
+          "cumulative_revenue": 494040.2121,
+          "cumulative_share_pct": 21.235
+        },
+        {
+          "year_month": "2024-01",
+          "revenue": 18461.9156,
+          "profit": -3189.803,
+          "cumulative_revenue": 512502.1277,
+          "cumulative_share_pct": 22.0286
+        },
+        {
+          "year_month": "2024-02",
+          "revenue": 11951.411,
+          "profit": 2813.8508,
+          "cumulative_revenue": 524453.5387,
+          "cumulative_share_pct": 22.5423
+        },
+        {
+          "year_month": "2024-03",
+          "revenue": 39978.628,
+          "profit": 9930.6134,
+          "cumulative_revenue": 564432.1667,
+          "cumulative_share_pct": 24.2606
+        },
+        {
+          "year_month": "2024-04",
+          "revenue": 34195.2085,
+          "profit": 4187.4962,
+          "cumulative_revenue": 598627.3752,
+          "cumulative_share_pct": 25.7304
+        },
+        {
+          "year_month": "2024-05",
+          "revenue": 30246.9465,
+          "profit": 4677.137,
+          "cumulative_revenue": 628874.3217,
+          "cumulative_share_pct": 27.0305
+        },
+        {
+          "year_month": "2024-06",
+          "revenue": 24797.292,
+          "profit": 3335.5572,
+          "cumulative_revenue": 653671.6137,
+          "cumulative_share_pct": 28.0964
+        },
+        {
+          "year_month": "2024-07",
+          "revenue": 28765.325,
+          "profit": 3288.6483,
+          "cumulative_revenue": 682436.9387,
+          "cumulative_share_pct": 29.3328
+        },
+        {
+          "year_month": "2024-08",
+          "revenue": 37057.0042,
+          "profit": 5371.6274,
+          "cumulative_revenue": 719493.9429,
+          "cumulative_share_pct": 30.9256
+        },
+        {
+          "year_month": "2024-09",
+          "revenue": 64627.046,
+          "profit": 8220.0251,
+          "cumulative_revenue": 784120.9889,
+          "cumulative_share_pct": 33.7034
+        },
+        {
+          "year_month": "2024-10",
+          "revenue": 31407.1335,
+          "profit": 2817.966,
+          "cumulative_revenue": 815528.1224,
+          "cumulative_share_pct": 35.0533
+        },
+        {
+          "year_month": "2024-11",
+          "revenue": 75972.5635,
+          "profit": 12474.7884,
+          "cumulative_revenue": 891500.6859,
+          "cumulative_share_pct": 38.3188
+        },
+        {
+          "year_month": "2024-12",
+          "revenue": 75532.5572,
+          "profit": 8093.0627,
+          "cumulative_revenue": 967033.2431,
+          "cumulative_share_pct": 41.5654
+        },
+        {
+          "year_month": "2025-01",
+          "revenue": 18830.331,
+          "profit": 2916.0233,
+          "cumulative_revenue": 985863.5741,
+          "cumulative_share_pct": 42.3748
+        },
+        {
+          "year_month": "2025-02",
+          "revenue": 22978.815,
+          "profit": 5004.5795,
+          "cumulative_revenue": 1008842.3891,
+          "cumulative_share_pct": 43.3625
+        },
+        {
+          "year_month": "2025-03",
+          "revenue": 53031.069,
+          "profit": 3707.8862,
+          "cumulative_revenue": 1061873.4581,
+          "cumulative_share_pct": 45.6419
+        },
+        {
+          "year_month": "2025-04",
+          "revenue": 38829.159,
+          "profit": 2991.6609,
+          "cumulative_revenue": 1100702.6171,
+          "cumulative_share_pct": 47.3108
+        },
+        {
+          "year_month": "2025-05",
+          "revenue": 57042.838,
+          "profit": 8676.6964,
+          "cumulative_revenue": 1157745.4551,
+          "cumulative_share_pct": 49.7627
+        },
+        {
+          "year_month": "2025-06",
+          "revenue": 40937.148,
+          "profit": 4926.3194,
+          "cumulative_revenue": 1198682.6031,
+          "cumulative_share_pct": 51.5222
+        },
+        {
+          "year_month": "2025-07",
+          "revenue": 40300.499,
+          "profit": 4559.8827,
+          "cumulative_revenue": 1238983.1021,
+          "cumulative_share_pct": 53.2545
+        },
+        {
+          "year_month": "2025-08",
+          "revenue": 31716.8143,
+          "profit": 2317.4993,
+          "cumulative_revenue": 1270699.9164,
+          "cumulative_share_pct": 54.6177
+        },
+        {
+          "year_month": "2025-09",
+          "revenue": 73521.6629,
+          "profit": 9370.1031,
+          "cumulative_revenue": 1344221.5793,
+          "cumulative_share_pct": 57.7779
+        },
+        {
+          "year_month": "2025-10",
+          "revenue": 59831.001,
+          "profit": 16256.8422,
+          "cumulative_revenue": 1404052.5803,
+          "cumulative_share_pct": 60.3495
+        },
+        {
+          "year_month": "2025-11",
+          "revenue": 79411.9658,
+          "profit": 4011.4075,
+          "cumulative_revenue": 1483464.5461,
+          "cumulative_share_pct": 63.7628
+        },
+        {
+          "year_month": "2025-12",
+          "revenue": 97502.277,
+          "profit": 17926.3013,
+          "cumulative_revenue": 1580966.8231,
+          "cumulative_share_pct": 67.9537
+        },
+        {
+          "year_month": "2026-01",
+          "revenue": 44259.214,
+          "profit": 7231.6391,
+          "cumulative_revenue": 1625226.0371,
+          "cumulative_share_pct": 69.8561
+        },
+        {
+          "year_month": "2026-02",
+          "revenue": 20301.1334,
+          "profit": 1613.872,
+          "cumulative_revenue": 1645527.1705,
+          "cumulative_share_pct": 70.7287
+        },
+        {
+          "year_month": "2026-03",
+          "revenue": 60728.4808,
+          "profit": 15013.091,
+          "cumulative_revenue": 1706255.6513,
+          "cumulative_share_pct": 73.3389
+        },
+        {
+          "year_month": "2026-04",
+          "revenue": 36779.0361,
+          "profit": 957.53,
+          "cumulative_revenue": 1743034.6874,
+          "cumulative_share_pct": 74.9198
+        },
+        {
+          "year_month": "2026-05",
+          "revenue": 45155.4822,
+          "profit": 6299.8072,
+          "cumulative_revenue": 1788190.1696,
+          "cumulative_share_pct": 76.8607
+        },
+        {
+          "year_month": "2026-06",
+          "revenue": 53056.0777,
+          "profit": 8246.5707,
+          "cumulative_revenue": 1841246.2473,
+          "cumulative_share_pct": 79.1412
+        },
+        {
+          "year_month": "2026-07",
+          "revenue": 45989.496,
+          "profit": 7006.5012,
+          "cumulative_revenue": 1887235.7433,
+          "cumulative_share_pct": 81.1179
+        },
+        {
+          "year_month": "2026-08",
+          "revenue": 64129.758,
+          "profit": 9488.0722,
+          "cumulative_revenue": 1951365.5013,
+          "cumulative_share_pct": 83.8743
+        },
+        {
+          "year_month": "2026-09",
+          "revenue": 88064.532,
+          "profit": 11050.8024,
+          "cumulative_revenue": 2039430.0333,
+          "cumulative_share_pct": 87.6596
+        },
+        {
+          "year_month": "2026-10",
+          "revenue": 83474.7832,
+          "profit": 10670.5312,
+          "cumulative_revenue": 2122904.8165,
+          "cumulative_share_pct": 91.2475
+        },
+        {
+          "year_month": "2026-11",
+          "revenue": 118454.505,
+          "profit": 9692.1037,
+          "cumulative_revenue": 2241359.3215,
+          "cumulative_share_pct": 96.339
+        },
+        {
+          "year_month": "2026-12",
+          "revenue": 85175.0328,
+          "profit": 8655.8269,
+          "cumulative_revenue": 2326534.3543,
+          "cumulative_share_pct": 100.0
+        }
+      ],
+      "error": null
+    }
+  },
+  "metadata": {
+    "database_path": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\database\\sales.db",
+    "order_lines": 10194
+  }
+}

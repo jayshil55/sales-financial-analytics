@@ -1,0 +1,126 @@
+{
+  "status": "SUCCESS",
+  "started_at_utc": "2026-12-09T18:01:33+00:00",
+  "finished_at_utc": "2026-12-09T18:02:44+00:00",
+  "error": null,
+  "metrics": {
+    "cleaned_row_count": 10194,
+    "database_rows": 10194,
+    "sql_queries_executed": 19,
+    "excel_sheets": 8,
+    "excel_charts": 9,
+    "dataset_source": "local_existing",
+    "dataset_path": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\data\\raw\\sample_superstore.xls",
+    "original_row_count": 10194,
+    "rejected_row_count": 0,
+    "date_range": {
+      "min": "2023-01-03",
+      "max": "2026-12-30"
+    },
+    "total_revenue": 2326534.3543,
+    "total_profit": 292296.8145999999,
+    "profit_margin_pct": 12.563614805849074,
+    "total_orders": 5111,
+    "average_order_value": 455.2013997847779,
+    "units_sold": 38654,
+    "unique_customers": 804,
+    "revenue_growth_pct": 21.441073674451868,
+    "reconciliation_passed": true
+  },
+  "outputs": {
+    "cleaned_data": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\data\\processed\\cleaned_sales.csv",
+    "database": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\database\\sales.db",
+    "sql_query_results": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\reports\\sql_query_results.json",
+    "excel_report": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\reports\\financial_report.xlsx",
+    "kpi_summary": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\reports\\kpi_summary.json",
+    "business_insights": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\reports\\business_insights.md",
+    "data_quality_report": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\reports\\data_quality_report.json",
+    "acquisition_metadata": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\data\\raw\\acquisition_metadata.json"
+  },
+  "steps": [
+    {
+      "step": "Acquire and validate source dataset",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.313
+    },
+    {
+      "step": "Record acquisition metadata",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.001
+    },
+    {
+      "step": "Clean and derive analytical features",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.096
+    },
+    {
+      "step": "Generate data quality report",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.003
+    },
+    {
+      "step": "Export cleaned dataset",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.081
+    },
+    {
+      "step": "Build SQLite database",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.376
+    },
+    {
+      "step": "Execute analytical SQL queries",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.164
+    },
+    {
+      "step": "Record SQL query results",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.001
+    },
+    {
+      "step": "Calculate financial KPIs",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.012
+    },
+    {
+      "step": "Reconcile Python and SQL KPIs",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.0
+    },
+    {
+      "step": "Generate Excel financial report",
+      "status": "OK",
+      "detail": "",
+      "seconds": 53.505
+    },
+    {
+      "step": "Verify Excel workbook contents",
+      "status": "OK",
+      "detail": "",
+      "seconds": 15.508
+    },
+    {
+      "step": "Write KPI summary JSON",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.005
+    },
+    {
+      "step": "Generate business insights",
+      "status": "OK",
+      "detail": "",
+      "seconds": 0.538
+    }
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "generated_at_utc": "2026-12-09T18:02:43+00:00",
+  "dataset": {
+    "name": "Tableau Sample Superstore",
+    "currency": "USD",
+    "order_lines": 10194,
+    "date_range": {
+      "min": "2023-01-03",
+      "max": "2026-12-30"
+    },
+    "source_information": {
+      "dataset_name": "Tableau Sample Superstore",
+      "source_type": "local_existing",
+      "source_url": null,
+      "source_path": "C:\\Users\\jaysh\\OneDrive\\Desktop\\Internshipsproject\\Sales\\sales-financial-analytics\\data\\raw\\sample_superstore.xls",
+      "source_file_name": "sample_superstore.xls",
+      "source_file_size_bytes": 3422208,
+      "source_sha256": "5045ed4fec49cae2cc0dfc5ab0d204ba09efa767fe00c996822499e8cc42fbbd",
+      "acquired_at_utc": "2026-12-09T18:01:33+00:00",
+      "sheet_name": "Orders",
+      "workbook_sheets": "Orders,People,Returns",
+      "encoding": null,
+      "raw_row_count": 10194,
+      "raw_column_count": 21,
+      "raw_columns": [
+        "Row ID",
+        "Order ID",
+        "Order Date",
+        "Ship Date",
+        "Ship Mode",
+        "Customer ID",
+        "Customer Name",
+        "Segment",
+        "Country/Region",
+        "City",
+        "State/Province",
+        "Postal Code",
+        "Region",
+        "Product ID",
+        "Category",
+        "Sub-Category",
+        "Product Name",
+        "Sales",
+        "Quantity",
+        "Discount",
+        "Profit"
+      ],
+      "currency": "USD",
+      "usage_note": "Tableau Sample Superstore is an educational/sample retail dataset published by Tableau Public. It is used here for portfolio analytics and is not audited financial data.",
+      "raw_date_range": {
+        "min": "2023-01-03",
+        "max": "2026-12-30"
+      }
+    }
+  },
+  "headline_kpis": {
+    "total_revenue": 2326534.3543,
+    "total_profit": 292296.8145999999,
+    "profit_margin_pct": 12.563614805849074,
+    "total_orders": 5111,
+    "average_order_value": 455.2013997847779,
+    "units_sold": 38654,
+    "unique_customers": 804,
+    "revenue_growth_pct": 21.441073674451868,
+    "revenue_growth_reference": "2026 vs 2025",
+    "loss_making_lines": 1901,
+    "loss_amount": -157038.9302
+  },
+  "definitions": {
+    "total_revenue": "SUM(sales) in USD.",
+    "total_profit": "SUM(profit) in USD; negative values are preserved.",
+    "profit_margin_pct": "SUM(profit) / SUM(sales) * 100.",
+    "total_orders": "COUNT(DISTINCT order_id).",
+    "average_order_value": "SUM(sales) / COUNT(DISTINCT order_id).",
+    "units_sold": "SUM(quantity).",
+    "unique_customers": "COUNT(DISTINCT customer_id).",
+    "revenue_growth_pct": "Latest full year revenue vs the prior year.",
+    "discount_band_methodology": "Bands use the net discount rate recorded per order line (0%, 1-20%, 21-40%, 41-60%, 61%+). Sales is already net of discount and is never discounted a second time.",
+    "profit_definition": "Profit is the source dataset's order-line profit (revenue after discount and cost). It is not audited net income."
+  },
+  "monthly_performance": [
+    {
+      "year_month": "2023-01",
+      "revenue": 14518.055000000002,
+      "profit": 2539.3906999999995,
+      "orders": 33,
+      "units": 306.0,
+      "customers": 33,
+      "profit_margin_pct": 17.491259676313383,
+      "revenue_mom_growth_pct": null,
+      "profit_mom_growth_pct": null
+    },
+    {
+      "year_month": "2023-02",
+      "revenue": 4519.892,
+      "profit": 862.3084000000001,
+      "orders": 28,
+      "units": 159.0,
+      "customers": 27,
+      "profit_margin_pct": 19.078075316843858,
+      "revenue_mom_growth_pct": -68.86709686662573,
+      "profit_mom_growth_pct": -66.0427046535218
+    },
+    {
+      "year_month": "2023-03",
+      "revenue": 56933.909,
+      "profit": 693.4498999999975,
+      "orders": 72,
+      "units": 597.0,
+      "customers": 70,
+      "profit_margin_pct": 1.2179910218355066,
+      "revenue_mom_growth_pct": 1159.6298539876618,
+      "profit_mom_growth_pct": -19.582147176115022
+    },
+    {
+      "year_month": "2023-04",
+      "revenue": 28295.345,
+      "profit": 3488.8352000000004,
+      "orders": 66,
+      "units": 536.0,
+      "customers": 64,
+      "profit_margin_pct": 12.330067719619606,
+      "revenue_mom_growth_pct": -50.30141879068939,
+      "profit_mom_growth_pct": 403.11279877609235
+    },
+    {
+      "year_month": "2023-05",
+      "revenue": 26319.767,
+      "profit": 3196.3917999999994,
+      "orders": 72,
+      "units": 504.0,
+      "customers": 68,
+      "profit_margin_pct": 12.144453254468399,
+      "revenue_mom_growth_pct": -6.981989440312536,
+      "profit_mom_growth_pct": -8.382264659563198
+    },
+    {
+      "year_month": "2023-06",
+      "revenue": 34669.4796,
+      "profit": 4999.759399999999,
+      "orders": 67,
+      "units": 524.0,
+      "customers": 64,
+      "profit_margin_pct": 14.421212714136036,
+      "revenue_mom_growth_pct": 31.724112907230516,
+      "profit_mom_growth_pct": 56.4188532832552
+    },
+    {
+      "year_month": "2023-07",
+      "revenue": 33946.393,
+      "profit": -841.4826000000028,
+      "orders": 65,
+      "units": 550.0,
+      "customers": 65,
+      "profit_margin_pct": -2.4788571793179996,
+      "revenue_mom_growth_pct": -2.0856574957069802,
+      "profit_mom_growth_pct": -116.83046188182583
+    },
+    {
+      "year_month": "2023-08",
+      "revenue": 28918.3385,
+      "profit": 5765.224999999999,
+      "orders": 75,
+      "units": 624.0,
+      "customers": 73,
+      "profit_margin_pct": 19.93622489756802,
+      "revenue_mom_growth_pct": -14.81174892425241,
+      "profit_mom_growth_pct": 785.1270602624439
+    },
+    {
+      "year_month": "2023-09",
+      "revenue": 82670.42880000001,
+      "profit": 8593.630199999998,
+      "orders": 134,
+      "units": 1015.0,
+      "customers": 121,
+      "profit_margin_pct": 10.395047327975147,
+      "revenue_mom_growth_pct": 185.87544474590064,
+      "profit_mom_growth_pct": 49.05975395582997
+    },
+    {
+      "year_month": "2023-10",
+      "revenue": 32413.339,
+      "profit": 3469.1749,
+      "orders": 81,
+      "units": 605.0,
+      "customers": 76,
+      "profit_margin_pct": 10.70292357106437,
+      "revenue_mom_growth_pct": -60.7921000646848,
+      "profit_mom_growth_pct": -59.630856584915634
+    },
+    {
+      "year_month": "2023-11",
+      "revenue": 78826.9567,
+      "profit": 9362.955699999997,
+      "orders": 152,
+      "units": 1235.0,
+      "customers": 140,
+      "profit_margin_pct": 11.87786017876293,
+      "revenue_mom_growth_pct": 143.19295429576076,
+      "profit_mom_growth_pct": 169.8899873857613
+    },
+    {
+      "year_month": "2023-12",
+      "revenue": 72008.3085,
+      "profit": 9554.657099999999,
+      "orders": 150,
+      "units": 1158.0,
+      "customers": 141,
+      "profit_margin_pct": 13.268825916109387,
+      "revenue_mom_growth_pct": -8.650147722879167,
+      "profit_mom_growth_pct": 2.0474453382279894
+    },
+    {
+      "year_month": "2024-01",
+      "revenue": 18461.915599999997,
+      "profit": -3189.8030000000003,
+      "orders": 31,
+      "units": 260.0,
+      "customers": 29,
+      "profit_margin_pct": -17.27774662776598,
+      "revenue_mom_growth_pct": -74.3614091421131,
+      "profit_mom_growth_pct": -133.3847982885749
+    },
+    {
+      "year_month": "2024-02",
+      "revenue": 11951.410999999998,
+      "profit": 2813.8507999999993,
+      "orders": 36,
+      "units": 239.0,
+      "customers": 36,
+      "profit_margin_pct": 23.544088643591955,
+      "revenue_mom_growth_pct": -35.26451285477656,
+      "profit_mom_growth_pct": 188.21393672273803
+    },
+    {
+      "year_month": "2024-03",
+      "revenue": 39978.628,
+      "profit": 9930.613399999997,
+      "orders": 81,
+      "units": 528.0,
+      "customers": 78,
+      "profit_margin_pct": 24.839805408029502,
+      "revenue_mom_growth_pct": 234.50969094778853,
+      "profit_mom_growth_pct": 252.91897495062634
+    },
+    {
+      "year_month": "2024-04",
+      "revenue": 34195.20850000001,
+      "profit": 4187.496199999999,
+      "orders": 72,
+      "units": 543.0,
+      "customers": 69,
+      "profit_margin_pct": 12.245856608828683,
+      "revenue_mom_growth_pct": -14.466278082379388,
+      "profit_mom_growth_pct": -57.83245171944766
+    },
+    {
+      "year_month": "2024-05",
+      "revenue": 30246.9465,
+      "profit": 4677.136999999999,
+      "orders": 75,
+      "units": 595.0,
+      "customers": 70,
+      "profit_margin_pct": 15.463170803042875,
+      "revenue_mom_growth_pct": -11.546243386701411,
+      "profit_mom_growth_pct": 11.69292523775903
+    },
+    {
+      "year_month": "2024-06",
+      "revenue": 24797.292,
+      "profit": 3335.5571999999993,
+      "orders": 68,
+      "units": 486.0,
+      "customers": 68,
+      "profit_margin_pct": 13.45129621411886,
+      "revenue_mom_growth_pct": -18.017205472294524,
+      "profit_mom_growth_pct": -28.683782407913217
+    },
+    {
+      "year_month": "2024-07",
+      "revenue": 28765.325000000004,
+      "profit": 3288.6482999999994,
+      "orders": 66,
+      "units": 557.0,
+      "customers": 64,
+      "profit_margin_pct": 11.432682578764533,
+      "revenue_mom_growth_pct": 16.001880366614238,
+      "profit_mom_growth_pct": -1.4063287537086733
+    },
+    {
+      "year_month": "2024-08",
+      "revenue": 37057.0042,
+      "profit": 5371.6273999999985,
+      "orders": 69,
+      "units": 603.0,
+      "customers": 64,
+      "profit_margin_pct": 14.49557921900227,
+      "revenue_mom_growth_pct": 28.825258188461273,
+      "profit_mom_growth_pct": 63.33845732302842
+    },
+    {
+      "year_month": "2024-09",
+      "revenue": 64627.046,
+      "profit": 8220.025099999997,
+      "orders": 142,
+      "units": 1090.0,
+      "customers": 127,
+      "profit_margin_pct": 12.719171939252796,
+      "revenue_mom_growth_pct": 74.39900336034178,
+      "profit_mom_growth_pct": 53.02671775037858
+    },
+    {
+      "year_month": "2024-10",
+      "revenue": 31407.133500000007,
+      "profit": 2817.966,
+      "orders": 88,
+      "units": 632.0,
+      "customers": 80,
+      "profit_margin_pct": 8.972375654721878,
+      "revenue_mom_growth_pct": -51.402492541590085,
+      "profit_mom_growth_pct": -65.7182798626734
+    },
+    {
+      "year_month": "2024-11",
+      "revenue": 75972.56350000002,
+      "profit": 12474.7884,
+      "orders": 158,
+      "units": 1310.0,
+      "customers": 146,
+      "profit_margin_pct": 16.420123035600867,
+      "revenue_mom_growth_pct": 141.8958848950669,
+      "profit_mom_growth_pct": 342.6876832438716
+    },
+    {
+      "year_month": "2024-12",
+      "revenue": 75532.55719999998,
+      "profit": 8093.0626999999995,
+      "orders": 167,
+      "units": 1243.0,
+      "customers": 143,
+      "profit_margin_pct": 10.714667952483941,
+      "revenue_mom_growth_pct": -0.5791647401762838,
+      "profit_mom_growth_pct": -35.12464948904464
+    },
+    {
+      "year_month": "2025-01",
+      "revenue": 18830.331000000006,
+      "profit": 2916.023299999999,
+      "orders": 50,
+      "units": 382.0,
+      "customers": 48,
+      "profit_margin_pct": 15.485778237249246,
+      "revenue_mom_growth_pct": -75.06991461954632,
+      "profit_mom_growth_pct": -63.96885322536795
+    },
+    {
+      "year_month": "2025-02",
+      "revenue": 22978.815000000002,
+      "profit": 5004.579499999998,
+      "orders": 45,
+      "units": 306.0,
+      "customers": 42,
+      "profit_margin_pct": 21.779101750895325,
+      "revenue_mom_growth_pct": 22.0308607427028,
+      "profit_mom_growth_pct": 71.62344004590086
+    },
+    {
+      "year_month": "2025-03",
+      "revenue": 53031.068999999996,
+      "profit": 3707.8861999999986,
+      "orders": 88,
+      "units": 592.0,
+      "customers": 82,
+      "profit_margin_pct": 6.991912985951686,
+      "revenue_mom_growth_pct": 130.78243590890125,
+      "profit_mom_growth_pct": -25.910134907438277
+    },
+    {
+      "year_month": "2025-04",
+      "revenue": 38829.159,
+      "profit": 2991.660899999998,
+      "orders": 90,
+      "units": 640.0,
+      "customers": 83,
+      "profit_margin_pct": 7.704676014229404,
+      "revenue_mom_growth_pct": -26.780357755941143,
+      "profit_mom_growth_pct": -19.316269738806998
+    },
+    {
+      "year_month": "2025-05",
+      "revenue": 57042.838,
+      "profit": 8676.696399999999,
+      "orders": 109,
+      "units": 875.0,
+      "customers": 97,
+      "profit_margin_pct": 15.210842770480667,
+      "revenue_mom_growth_pct": 46.90721990656559,
+      "profit_mom_growth_pct": 190.0294080789706
+    },
+    {
+      "year_month": "2025-06",
+      "revenue": 40937.14800000001,
+      "profit": 4926.3193999999985,
+      "orders": 100,
+      "units": 768.0,
+      "customers": 96,
+      "profit_margin_pct": 12.033860785807544,
+      "revenue_mom_growth_pct": -28.234377118473653,
+      "profit_mom_growth_pct": -43.223559141702836
+    },
+    {
+      "year_month": "2025-07",
+      "revenue": 40300.498999999996,
+      "profit": 4559.882699999999,
+      "orders": 97,
+      "units": 774.0,
+      "customers": 89,
+      "profit_margin_pct": 11.314705309232027,
+      "revenue_mom_growth_pct": -1.5551865020006086,
+      "profit_mom_growth_pct": -7.438346364630751
+    },
+    {
+      "year_month": "2025-08",
+      "revenue": 31716.814300000002,
+      "profit": 2317.499299999999,
+      "orders": 91,
+      "units": 704.0,
+      "customers": 87,
+      "profit_margin_pct": 7.306847648945622,
+      "revenue_mom_growth_pct": -21.29920202725032,
+      "profit_mom_growth_pct": -49.176339558032936
+    },
+    {
+      "year_month": "2025-09",
+      "revenue": 73521.66290000001,
+      "profit": 9370.103099999997,
+      "orders": 195,
+      "units": 1325.0,
+      "customers": 177,
+      "profit_margin_pct": 12.744683308842836,
+      "revenue_mom_growth_pct": 131.80658121771077,
+      "profit_mom_growth_pct": 304.3195654902679
+    },
+    {
+      "year_month": "2025-10",
+      "revenue": 59831.001000000004,
+      "profit": 16256.842199999996,
+      "orders": 107,
+      "units": 770.0,
+      "customers": 96,
+      "profit_margin_pct": 27.17126895470125,
+      "revenue_mom_growth_pct": -18.62126257756339,
+      "profit_mom_growth_pct": 73.49694049791194
+    },
+    {
+      "year_month": "2025-11",
+      "revenue": 79411.9658,
+      "profit": 4011.4074999999975,
+      "orders": 183,
+      "units": 1406.0,
+      "customers": 165,
+      "profit_margin_pct": 5.051389245422756,
+      "revenue_mom_growth_pct": 32.727122182027344,
+      "profit_mom_growth_pct": -75.32480508422479
+    },
+    {
+      "year_month": "2025-12",
+      "revenue": 97502.27699999999,
+      "profit": 17926.301299999996,
+      "orders": 185,
+      "units": 1476.0,
+      "customers": 163,
+      "profit_margin_pct": 18.38552067866066,
+      "revenue_mom_growth_pct": 22.780334194925548,
+      "profit_mom_growth_pct": 346.8830778224353
+    },
+    {
+      "year_month": "2026-01",
+      "revenue": 44259.214,
+      "profit": 7231.6391,
+      "orders": 71,
+      "units": 621.0,
+      "customers": 69,
+      "profit_margin_pct": 16.339284967871322,
+      "revenue_mom_growth_pct": -54.606994460242184,
+      "profit_mom_growth_pct": -59.6590563832596
+    },
+    {
+      "year_month": "2026-02",
+      "revenue": 20301.1334,
+      "profit": 1613.871999999999,
+      "orders": 53,
+      "units": 363.0,
+      "customers": 53,
+      "profit_margin_pct": 7.949664524641757,
+      "revenue_mom_growth_pct": -54.131283488224625,
+      "profit_mom_growth_pct": -77.68317835440655
+    },
+    {
+      "year_month": "2026-03",
+      "revenue": 60728.4808,
+      "profit": 15013.091,
+      "orders": 121,
+      "units": 914.0,
+      "customers": 121,
+      "profit_margin_pct": 24.721664040046264,
+      "revenue_mom_growth_pct": 199.13837618543997,
+      "profit_mom_growth_pct": 830.2528949012071
+    },
+    {
+      "year_month": "2026-04",
+      "revenue": 36779.036100000005,
+      "profit": 957.5299999999971,
+      "orders": 117,
+      "units": 736.0,
+      "customers": 110,
+      "profit_margin_pct": 2.60346681570591,
+      "revenue_mom_growth_pct": -39.43692380330383,
+      "profit_mom_growth_pct": -93.6220329311266
+    },
+    {
+      "year_month": "2026-05",
+      "revenue": 45155.4822,
+      "profit": 6299.807199999999,
+      "orders": 121,
+      "units": 901.0,
+      "customers": 115,
+      "profit_margin_pct": 13.95136734914548,
+      "revenue_mom_growth_pct": 22.77505608691032,
+      "profit_mom_growth_pct": 557.9226969390012
+    },
+    {
+      "year_month": "2026-06",
+      "revenue": 53056.0777,
+      "profit": 8246.570699999998,
+      "orders": 134,
+      "units": 934.0,
+      "customers": 119,
+      "profit_margin_pct": 15.543121650698271,
+      "revenue_mom_growth_pct": 17.49642593784549,
+      "profit_mom_growth_pct": 30.901953634390576
+    },
+    {
+      "year_month": "2026-07",
+      "revenue": 45989.49600000001,
+      "profit": 7006.5012,
+      "orders": 112,
+      "units": 856.0,
+      "customers": 103,
+      "profit_margin_pct": 15.235003227693555,
+      "revenue_mom_growth_pct": -13.31908050187433,
+      "profit_mom_growth_pct": -15.037396089989247
+    },
+    {
+      "year_month": "2026-08",
+      "revenue": 64129.75800000001,
+      "profit": 9488.0722,
+      "orders": 114,
+      "units": 899.0,
+      "customers": 105,
+      "profit_margin_pct": 14.79511617679892,
+      "revenue_mom_growth_pct": 39.44435920758949,
+      "profit_mom_growth_pct": 35.41811995978822
+    },
+    {
+      "year_month": "2026-09",
+      "revenue": 88064.53199999999,
+      "profit": 11050.8024,
+      "orders": 231,
+      "units": 1685.0,
+      "customers": 199,
+      "profit_margin_pct": 12.548527936309254,
+      "revenue_mom_growth_pct": 37.32241434623842,
+      "profit_mom_growth_pct": 16.470471209103994
+    },
+    {
+      "year_month": "2026-10",
+      "revenue": 83474.78319999999,
+      "profit": 10670.531199999998,
+      "orders": 151,
+      "units": 1166.0,
+      "customers": 138,
+      "profit_margin_pct": 12.782939698608283,
+      "revenue_mom_growth_pct": -5.211801727396907,
+      "profit_mom_growth_pct": -3.441118447652298
+    },
+    {
+      "year_month": "2026-11",
+      "revenue": 118454.50499999999,
+      "profit": 9692.1037,
+      "orders": 262,
+      "units": 1842.0,
+      "customers": 217,
+      "profit_margin_pct": 8.182131781311314,
+      "revenue_mom_growth_pct": 41.904537465153915,
+      "profit_mom_growth_pct": -9.169435725936475
+    },
+    {
+      "year_month": "2026-12",
+      "revenue": 85175.03279999999,
+      "profit": 8655.826899999998,
+      "orders": 236,
+      "units": 1820.0,
+      "customers": 202,
+      "profit_margin_pct": 10.162399256510763,
+      "revenue_mom_growth_pct": -28.094729026979604,
+      "profit_mom_growth_pct": -10.691969793926178
+    }
+  ],
+  "yearly_performance": [
+    {
+      "order_year": 2023,
+      "revenue": 494040.2120999999,
+      "profit": 51684.29569999999,
+      "orders": 995,
+      "units": 7813.0,
+      "customers": 605,
+      "profit_margin_pct": 10.461556455153177,
+      "revenue_yoy_growth_pct": null,
+      "profit_yoy_growth_pct": null
+    },
+    {
+      "order_year": 2024,
+      "revenue": 472993.031,
+      "profit": 62020.96949999998,
+      "orders": 1053,
+      "units": 8086.0,
+      "customers": 577,
+      "profit_margin_pct": 13.112448902021978,
+      "revenue_yoy_growth_pct": -4.260216189798668,
+      "profit_yoy_growth_pct": 19.99964139977628
+    },
+    {
+      "order_year": 2025,
+      "revenue": 613933.58,
+      "profit": 82665.20179999998,
+      "orders": 1340,
+      "units": 10018.0,
+      "customers": 653,
+      "profit_margin_pct": 13.46484448692316,
+      "revenue_yoy_growth_pct": 29.797595263089605,
+      "profit_yoy_growth_pct": 33.28589099207811
+    },
+    {
+      "order_year": 2026,
+      "revenue": 745567.5311999999,
+      "profit": 95926.3476,
+      "orders": 1723,
+      "units": 12737.0,
+      "customers": 704,
+      "profit_margin_pct": 12.866218496077128,
+      "revenue_yoy_growth_pct": 21.441073674451868,
+      "profit_yoy_growth_pct": 16.04199289573381
+    }
+  ],
+  "regional_performance": [
+    {
+      "region": "West",
+      "revenue": 739813.6085,
+      "profit": 110798.81699999998,
+      "orders": 1635,
+      "units": 12466.0,
+      "customers": 686,
+      "profit_margin_pct": 14.976585416514407,
+      "revenue_share_pct": 31.7989548330823,
+      "profit_share_pct": 37.90626906133927,
+      "states": 14
+    },
+    {
+      "region": "East",
+      "revenue": 691828.1680000001,
+      "profit": 94883.26029999998,
+      "orders": 1475,
+      "units": 11159.0,
+      "customers": 685,
+      "profit_margin_pct": 13.71485936663972,
+      "revenue_share_pct": 29.736426058843,
+      "profit_share_pct": 32.461270722311866,
+      "states": 20
+    },
+    {
+      "region": "Central",
+      "revenue": 503170.6728,
+      "profit": 39865.30699999998,
+      "orders": 1179,
+      "units": 8820.0,
+      "customers": 629,
+      "profit_margin_pct": 7.9228200598737235,
+      "revenue_share_pct": 21.62747658851538,
+      "profit_share_pct": 13.638638879645178,
+      "states": 14
+    },
+    {
+      "region": "South",
+      "revenue": 391721.905,
+      "profit": 46749.43029999999,
+      "orders": 822,
+      "units": 6209.0,
+      "customers": 512,
+      "profit_margin_pct": 11.934341609004477,
+      "revenue_share_pct": 16.83714251955931,
+      "profit_share_pct": 15.99382133670368,
+      "states": 11
+    }
+  ],
+  "category_performance": [
+    {
+      "category": "Technology",
+      "revenue": 839893.279,
+      "profit": 146543.37559999997,
+      "orders": 1560,
+      "units": 7017.0,
+      "profit_margin_pct": 17.447856681801113,
+      "revenue_share_pct": 36.10061796197736,
+      "profit_share_pct": 50.13512576267398
+    },
+    {
+      "category": "Furniture",
+      "revenue": 754747.7613,
+      "profit": 19729.99559999998,
+      "orders": 1819,
+      "units": 8369.0,
+      "profit_margin_pct": 2.6141178035449153,
+      "revenue_share_pct": 32.44086036834328,
+      "profit_share_pct": 6.749986525511724
+    },
+    {
+      "category": "Office Supplies",
+      "revenue": 731893.314,
+      "profit": 126023.44339999997,
+      "orders": 3812,
+      "units": 23268.0,
+      "profit_margin_pct": 17.218826977834638,
+      "revenue_share_pct": 31.458521669679346,
+      "profit_share_pct": 43.11488771181429
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Consumer",
+      "revenue": 1170659.787,
+      "profit": 136371.44629999995,
+      "orders": 2628,
+      "units": 19844.0,
+      "customers": 416,
+      "profit_margin_pct": 11.64910999885571,
+      "revenue_share_pct": 50.31775201755936,
+      "profit_share_pct": 46.65512571069941,
+      "average_order_value": 445.4565399543379
+    },
+    {
+      "segment": "Corporate",
+      "revenue": 715806.1348,
+      "profit": 94249.63999999998,
+      "orders": 1552,
+      "units": 11898.0,
+      "customers": 239,
+      "profit_margin_pct": 13.166922636997771,
+      "revenue_share_pct": 30.767056307465072,
+      "profit_share_pct": 32.24449781602239,
+      "average_order_value": 461.2152930412371
+    },
+    {
+      "segment": "Home Office",
+      "revenue": 440068.4325,
+      "profit": 61675.72829999999,
+      "orders": 931,
+      "units": 6912.0,
+      "customers": 149,
+      "profit_margin_pct": 14.015031241760333,
+      "revenue_share_pct": 18.915191674975556,
+      "profit_share_pct": 21.1003764732782,
+      "average_order_value": 472.68360096670244
+    }
+  ],
+  "discount_band_performance": [
+    {
+      "discount_band": "0% (No Discount)",
+      "orders": 2714,
+      "units": 18770.0,
+      "revenue": 1105323.79,
+      "profit": 326718.5872,
+      "average_discount_pct": 0.0,
+      "profit_margin_pct": 29.558631611466534,
+      "revenue_share_pct": 47.50945490906221,
+      "profit_share_pct": 111.77630780790592,
+      "loss_lines": 0
+    },
+    {
+      "discount_band": "1-20%",
+      "orders": 2541,
+      "units": 14431.0,
+      "revenue": 856450.4145000001,
+      "profit": 101598.91319999997,
+      "average_discount_pct": 19.68344577062792,
+      "profit_margin_pct": 11.862789891848427,
+      "revenue_share_pct": 36.8122831677543,
+      "profit_share_pct": 34.758816423995334,
+      "loss_lines": 531
+    },
+    {
+      "discount_band": "21-40%",
+      "orders": 404,
+      "units": 1749.0,
+      "revenue": 235465.28379999998,
+      "profit": -35990.95750000001,
+      "average_discount_pct": 34.57758620689655,
+      "profit_margin_pct": -15.28503774279103,
+      "revenue_share_pct": 10.120859954842404,
+      "profit_share_pct": -12.313154198841557,
+      "loss_lines": 419
+    },
+    {
+      "discount_band": "41-60%",
+      "orders": 206,
+      "units": 840.0,
+      "revenue": 71509.454,
+      "profit": -29163.886400000003,
+      "average_discount_pct": 56.349557522123895,
+      "profit_margin_pct": -40.78325979107602,
+      "revenue_share_pct": 3.0736470264379796,
+      "profit_share_pct": -9.977490326026977,
+      "loss_lines": 226
+    },
+    {
+      "discount_band": "61%+",
+      "orders": 600,
+      "units": 2864.0,
+      "revenue": 57785.412000000004,
+      "profit": -70865.84190000001,
+      "average_discount_pct": 74.15172413793104,
+      "profit_margin_pct": -122.63621465569894,
+      "revenue_share_pct": 2.4837549419031166,
+      "profit_share_pct": -24.244479707032713,
+      "loss_lines": 725
+    }
+  ],
+  "customer_concentration": {
+    "customers": 804,
+    "top_10_customers": 10,
+    "top_10_share_pct": 6.611171191851074,
+    "top_10_percent_customers": 80,
+    "top_10_percent_share_pct": 30.86919616177705,
+    "average_customer_revenue": 2893.699445646766
+  },
+  "reconciliation": {
+    "passed": true,
+    "failed_metrics": [],
+    "tolerance_rule": "max(1e-6, 1e-9 * |python_value|)",
+    "comparisons": [
+      {
+        "metric": "total_revenue",
+        "python_value": 2326534.3543,
+        "sql_value": 2326534.3543,
+        "difference": 0.0,
+        "tolerance": 0.0023265343543,
+        "unit": "USD",
+        "passed": true,
+        "note": ""
+      },
+      {
+        "metric": "total_profit",
+        "python_value": 292296.8145999999,
+        "sql_value": 292296.8146,
+        "difference": -5.820766091346741e-11,
+        "tolerance": 0.0002922968145999999,
+        "unit": "USD",
+        "passed": true,
+        "note": ""
+      },
+      {
+        "metric": "profit_margin_pct",
+        "python_value": 12.563614805849074,
+        "sql_value": 12.563615,
+        "difference": -1.9415092644692322e-07,
+        "tolerance": 1e-06,
+        "unit": "%",
+        "passed": true,
+        "note": ""
+      },
+      {
+        "metric": "total_orders",
+        "python_value": 5111.0,
+        "sql_value": 5111.0,
+        "difference": 0.0,
+        "tolerance": 5.111000000000001e-06,
+        "unit": "count",
+        "passed": true,
+        "note": ""
+      },
+      {
+        "metric": "average_order_value",
+        "python_value": 455.2013997847779,
+        "sql_value": 455.2014,
+        "difference": -2.1522208726310055e-07,
+        "tolerance": 1e-06,
+        "unit": "USD",
+        "passed": true,
+        "note": ""
+      },
+      {
+        "metric": "units_sold",
+        "python_value": 38654.0,
+        "sql_value": 38654.0,
+        "difference": 0.0,
+        "tolerance": 3.8654e-05,
+        "unit": "count",
+        "passed": true,
+        "note": ""
+      },
+      {
+        "metric": "unique_customers",
+        "python_value": 804.0,
+        "sql_value": 804.0,
+        "difference": 0.0,
+        "tolerance": 1e-06,
+        "unit": "count",
+        "passed": true,
+        "note": ""
+      }
+    ]
+  },
+  "data_quality": {
+    "original_row_count": 10194,
+    "cleaned_row_count": 10194,
+    "rejected_row_count": 0,
+    "duplicate_rows_removed": 0,
+    "validation_summary": {
+      "passed": 11,
+      "warnings": 0,
+      "failed": 0
+    },
+    "date_range": {
+      "min": "2023-01-03",
+      "max": "2026-12-30"
+    },
+    "reconciliation": {
+      "passed": true,
+      "failed_metrics": []
+    }
+  }
+}
